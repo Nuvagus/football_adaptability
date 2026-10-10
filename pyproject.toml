@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "football-positional-adaptability"
+version = "0.1.0"
+description = "Reproducible, source-separated football research data workflow"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2,<3", "numpy>=2,<3", "pyarrow>=18", "requests>=2.32", "PyYAML>=6", "duckdb>=1.2", "matplotlib>=3.9", "ijson>=3.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.11"]
+kaggle = ["kaggle>=1.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]
