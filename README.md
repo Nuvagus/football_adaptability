@@ -1,0 +1,128 @@
+# Predicting Positional Adaptability in Football
+
+Can observed player performance help estimate suitability for alternative playing positions?
+
+This university research repository acquires real football data, normalizes provider schemas and prepares exploratory features. **It does not train or claim to validate an adaptability model.** It never generates football observations or fills missing measurements with invented values.
+
+## Project status
+
+The first reproducible scope is the complete StatsBomb men's World Cup 2022 and Wyscout men's World Cup 2018 event tournaments, published Transfermarkt metadata with 2022-season validation history, and one real match each from SkillCorner and Metrica. This is an intentionally bounded first dataset, not every match in each provider's archive.
+
+Actual counts, access outcomes and the answers to all 16 verification questions are in [the Week 5 report](outputs/reports/week5_summary.md). Test and publication results are recorded in [verification.json](outputs/reports/verification.json). The [quality report](docs/DATA_QUALITY_REPORT.md) documents source problems rather than hiding them.
+
+## Data sources
+
+| Source | Purpose | Access |
+|---|---|---|
+| [StatsBomb](https://github.com/statsbomb/open-data) | Primary events and observed position intervals | Official GitHub, pinned revision |
+| [Wyscout](https://figshare.com/collections/Soccer_match_event_dataset/4415000) | Secondary event comparison | Official figshare collection |
+| [Transfermarkt datasets](https://github.com/dcaribou/transfermarkt-datasets) | Metadata and position validation | Maintainer-published CSVs; no scraping |
+| [SkillCorner](https://github.com/SkillCorner/opendata) | Tracking extension | Official repository and Git LFS |
+| [PFF FC](https://www.blog.fc.pff.com/blog/pff-fc-release-2022-world-cup-data) | Optional tracking/event extension | Manual request form |
+| [FIFA 21](https://www.kaggle.com/datasets/stefanoleone992/fifa-21-complete-player-dataset) | Auxiliary game attributes | Authenticated Kaggle API or manual |
+| [Market values](https://www.kaggle.com/datasets/aricht1995/european-football-market-values) | Auxiliary metadata | Authenticated Kaggle API or manual; licence listed Unknown |
+| [Metrica](https://github.com/metrica-sports/sample-data) | Tracking architecture development | Official anonymized sample |
+| [Last Row](https://github.com/Friends-of-Tracking-Data-FoTD/Last-Row) | Reference only; excluded from research | README inspected; observations disabled |
+
+See [source comparison and licence evidence](docs/DATA_SOURCES.md) and [the source registry](config/sources.yaml).
+
+## Dataset architecture
+
+1. `data/raw/`: unchanged downloaded files, with URL, size, SHA256 and retrieval time. Never committed.
+2. `data/processed/<source>/`: normalized provider tables and retained original payloads; tracking lives under `data/processed/tracking/`.
+3. `data/processed/research/`: source-qualified player-match features, interval-aware player-position profiles and positional history.
+
+`data/interim/` holds download manifests and restart checkpoints. Parquet is the exchange format. A generated DuckDB database exposes views over the research Parquet files. The database is local and regenerated after moving the repository.
+
+## Position taxonomy
+
+`GK`, `CB`, `FB_WB`, `DM`, `CM`, `AM`, `WINGER`, `FORWARD`, plus `UNKNOWN`.
+
+Original labels/IDs are retained. Broad roles such as “Defender” cannot identify an eight-class position. A generic player role or bench label is not an observed match position. [Every encountered label and mapping](docs/POSITION_MAPPING.md) is reported. Goalkeepers stay in the data, but the initial outfield eligibility flag excludes them.
+
+## Installation
+
+Python 3.11+ is supported; the recorded environment uses Python 3.13. Run from this repository:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+For the exact tested dependency versions:
+
+```powershell
+python -m pip install -r requirements-lock.txt
+python -m pip install -e . --no-deps
+```
+
+On Linux/macOS activate with `source .venv/bin/activate`. If PowerShell activation is disabled, run `.venv\Scripts\python.exe` directly. Dependencies are conventional pandas, NumPy, PyArrow, requests, DuckDB and matplotlib; notebooks are optional readers of generated data.
+
+## Running the pipeline
+
+```powershell
+python scripts/run_pipeline.py
+```
+
+The command checks sources, downloads/cache-verifies raw files, normalizes source tables, reconstructs positions and playing time, computes supported features, aggregates research datasets, validates provenance and produces reports/plots. Manual-access sources are reported and skipped without blocking other sources. Unexpected failures are logged and produce a nonzero exit status.
+
+```powershell
+python scripts/download_data.py --source statsbomb
+python scripts/build_interim.py --source statsbomb
+python scripts/build_features.py --source statsbomb
+python scripts/build_research_dataset.py
+python scripts/validate_data.py
+python scripts/run_pipeline.py --offline
+python scripts/verify_project.py
+```
+
+`--force` rebuilds processed stages, never raw downloads. Edit [pipeline.yaml](config/pipeline.yaml) to change coverage and eligibility thresholds. The Wyscout download includes the full published archive; only its configured `World_Cup` member is normalized. Transfermarkt downloads the six configured published tables and filters match history to its provider season `2022`. Other seasons remain untouched in raw files.
+
+## Output datasets
+
+| Research output | Unit and meaning |
+|---|---|
+| `player_match_features.parquet` | One real source/player/match; all appearances retained; eligibility flag provided |
+| `player_match_positions.parquet` | Observed position intervals, with source-specific metadata and unknowns |
+| `player_position_profiles.parquet` | Player × position within a source; performance and minutes allocated using intervals |
+| `player_position_history.parquet` | Observed positions, minutes, first/last dates and multi-position flag |
+| `player_identity_map.parquet` | Namespaced source identities; no forced cross-source matches |
+
+Source-level `player_match_position_features.parquet` supports interval-aware aggregation. Raw StatsBomb lineup intervals with invalid chronology are retained in `lineup_intervals_audit.parquet`; canonical time is reconstructed from observed events. Wyscout exact minutes and match roles are not supplied reliably enough for this taxonomy, so its per-90 features remain null and its rows are ineligible for the initial supervised model.
+
+Use [feature_groups.json](config/feature_groups.json) as an explicit predictor allowlist. Positions, identities, listed FIFA positions and market values are not performance features. [The data dictionary](docs/DATA_DICTIONARY.md) defines measurement units and provider differences.
+
+## Data licences / attribution
+
+Project code is MIT licensed. Third-party data retains its own terms; the project licence does not relicense it. StatsBomb requires attribution and its logo with published analysis; its custom agreement also restricts redistribution and commercial exploitation and requests registration of interest. Read the linked source agreement before reuse. This repository publishes code and aggregate research summaries, not raw or processed third-party datasets.
+
+Data source: **StatsBomb**.
+
+![StatsBomb](https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/img/SB%20-%20Icon%20Lockup%20-%20Colour%20positive.png)
+
+Wyscout: cite Pappalardo et al. (2019), *A public data set of spatio-temporal match events in soccer competitions*, [DOI: 10.1038/s41597-019-0247-7](https://doi.org/10.1038/s41597-019-0247-7), and the [CC BY 4.0 collection](https://doi.org/10.6084/m9.figshare.c.4415000). Credit Transfermarkt dataset maintainer dcaribou, SkillCorner and Metrica Sports for their respective data. All inspected licence statements are recorded in the source registry; Unknown is not treated as permission.
+
+## Data availability limitations
+
+PFF needs the provider request form: [exact steps and expected files](docs/manual_data/PFF.md). Kaggle credentials were absent during initial setup: [official API/manual instructions](docs/manual_data/KAGGLE.md). Optional adapters ingest legally provided native files with provenance, but do not guess uninspected football semantics. Last Row is excluded because its author documents incomplete player coverage and inadequate research accuracy.
+
+## Reproducibility
+
+Pinned GitHub revisions, source archive identifiers, checksum manifests, package versions and the explicit scope record the run. Public endpoints can change or disappear; preserve the local raw snapshot. Transfermarkt's published endpoint is mutable, so its checksum ledger identifies this exact download. Retrieval timestamps naturally differ on a new machine; football values should agree for the same bytes/configuration. CI runs lint/tests without downloading football data.
+
+## Current limitations
+
+These are selected men's tournaments and a small tracking sample, with substantial selection and provider bias. Counts with similar names can represent different events. Coordinate units are not metres; zone rectangles are operational proxies. Per-90 statistics can be noisy in short appearances. Match labels reduce multiple observed positions to a dominant role; profiles instead retain interval allocations. Playing several positions does not establish success in them. See [methodology](docs/METHODOLOGY.md) and [limitations](docs/LIMITATIONS.md).
+
+## GitHub publication
+
+If GitHub CLI is missing on Windows, install it with `winget install --id GitHub.cli --exact`, then open a fresh terminal. From this repository:
+
+```powershell
+gh auth login
+gh auth status
+gh repo create football-positional-adaptability --public --source=. --remote=origin --push
+```
+
+If you already created the repository, add its actual URL as `origin` and run `git push -u origin main`. Never place tokens in repository files or command arguments.

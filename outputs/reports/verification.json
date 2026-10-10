@@ -1,0 +1,26 @@
+{
+  "python": "3.13.2",
+  "lint": {
+    "returncode": 0,
+    "output": "All checks passed!"
+  },
+  "format": {
+    "returncode": 0,
+    "output": "51 files already formatted"
+  },
+  "tests": {
+    "returncode": 0,
+    "output": "............................                                             [100%]\n28 passed in 0.47s"
+  },
+  "git_file_checks": {
+    "forbidden_paths": [],
+    "possible_credentials": [],
+    "checked_tracked_and_unignored_files": 90
+  },
+  "github": {
+    "cli_available": false,
+    "pushed": false,
+    "reason": "GitHub CLI unavailable; authentication cannot be checked; local work complete"
+  },
+  "all_checks_passed": true
+}

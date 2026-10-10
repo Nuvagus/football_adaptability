@@ -1,0 +1,76 @@
+{
+  "transfermarkt": {
+    "source": "transfermarkt",
+    "checked_at": "2026-10-10T08:47:13.439114+00:00",
+    "research_usage": "validation",
+    "normalization": "processed",
+    "status": "processed",
+    "download": "downloaded"
+  },
+  "skillcorner": {
+    "source": "skillcorner",
+    "checked_at": "2026-10-10T08:47:13.456194+00:00",
+    "research_usage": "tracking_extension",
+    "status": "processed",
+    "normalization": "processed",
+    "download": "downloaded"
+  },
+  "statsbomb": {
+    "source": "statsbomb",
+    "checked_at": "2026-10-10T08:47:13.370876+00:00",
+    "research_usage": "primary",
+    "download": "downloaded",
+    "normalization": "processed",
+    "features": "features_built",
+    "status": "processed"
+  },
+  "wyscout": {
+    "source": "wyscout",
+    "checked_at": "2026-10-10T08:47:13.406499+00:00",
+    "research_usage": "primary_or_validation",
+    "download": "downloaded",
+    "normalization": "processed",
+    "features": "features_built",
+    "status": "processed"
+  },
+  "pff": {
+    "source": "pff",
+    "checked_at": "2026-10-10T08:47:13.473802+00:00",
+    "research_usage": "tracking_extension",
+    "download": "manual_access_required",
+    "normalization": "manual_access_required",
+    "status": "manual_access_required"
+  },
+  "fifa21": {
+    "source": "fifa21",
+    "checked_at": "2026-10-10T08:47:13.487011+00:00",
+    "research_usage": "auxiliary_player_attributes",
+    "download": "manual_access_required",
+    "normalization": "manual_access_required",
+    "status": "manual_access_required"
+  },
+  "market_values": {
+    "source": "market_values",
+    "checked_at": "2026-10-10T08:47:13.500132+00:00",
+    "research_usage": "auxiliary_market_data",
+    "download": "manual_access_required",
+    "normalization": "manual_access_required",
+    "status": "manual_access_required"
+  },
+  "metrica": {
+    "source": "metrica",
+    "checked_at": "2026-10-10T08:47:13.512922+00:00",
+    "research_usage": "tracking_sample",
+    "download": "downloaded",
+    "normalization": "processed",
+    "status": "processed"
+  },
+  "last_row": {
+    "source": "last_row",
+    "checked_at": "2026-10-10T08:47:13.529994+00:00",
+    "research_usage": "educational_only",
+    "download": "excluded_research_reference_only",
+    "normalization": "excluded_research",
+    "status": "excluded_research"
+  }
+}

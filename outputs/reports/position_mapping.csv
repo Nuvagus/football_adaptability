@@ -1,0 +1,72 @@
+source,source_position,source_position_id,normalized_position,position_group,position_side,occurrences_across_tables,tables
+skillcorner,AM,,AM,midfield,centre,631,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,Attacking Midfield,,AM,midfield,centre,4,tracking/skillcorner/1874553_players.parquet
+skillcorner,CF,,FORWARD,attack,centre,536,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,Center Forward,,FORWARD,attack,centre,4,tracking/skillcorner/1874553_players.parquet
+skillcorner,GK,,GK,goalkeeper,centre,140,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,Goalkeeper,,GK,goalkeeper,centre,2,tracking/skillcorner/1874553_players.parquet
+skillcorner,LB,,FB_WB,defence,left,406,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,LCB,,CB,defence,left,374,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,LDM,,DM,midfield,left,502,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,LW,,WINGER,attack,left,505,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,Left Back,,FB_WB,defence,left,2,tracking/skillcorner/1874553_players.parquet
+skillcorner,Left Center Back,,CB,defence,left,2,tracking/skillcorner/1874553_players.parquet
+skillcorner,Left Defensive Midfield,,DM,midfield,left,3,tracking/skillcorner/1874553_players.parquet
+skillcorner,Left Winger,,WINGER,attack,left,4,tracking/skillcorner/1874553_players.parquet
+skillcorner,RB,,FB_WB,defence,right,422,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,RCB,,CB,defence,right,411,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,RDM,,DM,midfield,right,457,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,RW,,WINGER,attack,right,531,tracking/skillcorner/1874553_dynamic_events.parquet
+skillcorner,Right Back,,FB_WB,defence,right,2,tracking/skillcorner/1874553_players.parquet
+skillcorner,Right Center Back,,CB,defence,right,2,tracking/skillcorner/1874553_players.parquet
+skillcorner,Right Defensive Midfield,,DM,midfield,right,4,tracking/skillcorner/1874553_players.parquet
+skillcorner,Right Winger,,WINGER,attack,right,3,tracking/skillcorner/1874553_players.parquet
+skillcorner,Substitute,,UNKNOWN,UNKNOWN,UNKNOWN,4,tracking/skillcorner/1874553_players.parquet
+statsbomb,Center Attacking Midfield,,AM,midfield,centre,7659,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Center Back,,CB,defence,centre,5482,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Center Defensive Midfield,,DM,midfield,centre,10863,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Center Forward,,FORWARD,attack,centre,11489,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Goalkeeper,,GK,goalkeeper,centre,11011,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Attacking Midfield,,AM,midfield,left,1050,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Back,,FB_WB,defence,left,17699,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Center Back,,CB,defence,left,25017,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Center Forward,,FORWARD,attack,left,4882,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Center Midfield,,CM,midfield,left,9815,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Defensive Midfield,,DM,midfield,left,15036,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Midfield,,WINGER,attack,left,4105,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Wing,,WINGER,attack,left,12367,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Left Wing Back,,FB_WB,defence,left,5217,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,,,UNKNOWN,UNKNOWN,UNKNOWN,1125,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Attacking Midfield,,AM,midfield,right,1017,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Back,,FB_WB,defence,right,17703,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Center Back,,CB,defence,right,24658,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Center Forward,,FORWARD,attack,right,4866,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Center Midfield,,CM,midfield,right,10122,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Defensive Midfield,,DM,midfield,right,14808,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Midfield,,WINGER,attack,right,4302,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Wing,,WINGER,attack,right,12426,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Right Wing Back,,FB_WB,defence,right,4852,"statsbomb/events_normalized.parquet, statsbomb/player_match_positions.parquet"
+statsbomb,Substitute,,UNKNOWN,UNKNOWN,UNKNOWN,5,statsbomb/events_normalized.parquet
+transfermarkt,Attack,,UNKNOWN,UNKNOWN,UNKNOWN,286,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet"
+transfermarkt,Attacking Midfield,,AM,midfield,centre,29467,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Central Midfield,,CM,midfield,centre,47693,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Centre-Back,,CB,defence,centre,75256,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Centre-Forward,,FORWARD,attack,centre,55168,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Defender,,UNKNOWN,UNKNOWN,UNKNOWN,261,transfermarkt/game_lineups.parquet
+transfermarkt,Defensive Midfield,,DM,midfield,centre,36840,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Goalkeeper,,GK,goalkeeper,centre,42130,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Left Midfield,,WINGER,attack,left,10522,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Left Winger,,WINGER,attack,left,29667,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Left-Back,,FB_WB,defence,left,28450,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,,,UNKNOWN,UNKNOWN,UNKNOWN,1378,"transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Right Midfield,,WINGER,attack,right,10632,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Right Winger,,WINGER,attack,right,29627,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Right-Back,,FB_WB,defence,right,29960,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Second Striker,,FORWARD,attack,centre,3511,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet, transfermarkt/players.parquet"
+transfermarkt,Sweeper,,UNKNOWN,UNKNOWN,UNKNOWN,17,"transfermarkt/game_lineups.parquet, transfermarkt/player_match_positions.parquet"
+transfermarkt,midfield,,UNKNOWN,UNKNOWN,UNKNOWN,546,transfermarkt/game_lineups.parquet
+wyscout,Defender,,UNKNOWN,UNKNOWN,UNKNOWN,1767,"wyscout/player_match_positions.parquet, wyscout/players.parquet"
+wyscout,Forward,,UNKNOWN,UNKNOWN,UNKNOWN,1135,"wyscout/player_match_positions.parquet, wyscout/players.parquet"
+wyscout,Goalkeeper,,GK,goalkeeper,centre,555,"wyscout/player_match_positions.parquet, wyscout/players.parquet"
+wyscout,Midfielder,,UNKNOWN,UNKNOWN,UNKNOWN,1936,"wyscout/player_match_positions.parquet, wyscout/players.parquet"
+wyscout,,,UNKNOWN,UNKNOWN,UNKNOWN,101759,wyscout/events_normalized.parquet

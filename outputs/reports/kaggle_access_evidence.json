@@ -1,0 +1,18 @@
+{
+  "fifa21": {
+    "metadata_url": "https://www.kaggle.com/api/v1/datasets/list?search=fifa-21-complete-player-dataset",
+    "checked_at": "2026-10-10T08:41:40.159951+00:00",
+    "ref": "stefanoleone992/fifa-21-complete-player-dataset",
+    "licence_stated": "CC0: Public Domain",
+    "last_updated": "2020-10-08T19:03:26.977Z",
+    "football_files_downloaded": false
+  },
+  "market_values": {
+    "metadata_url": "https://www.kaggle.com/api/v1/datasets/list?search=european-football-market-values",
+    "checked_at": "2026-10-10T08:41:40.544120+00:00",
+    "ref": "aricht1995/european-football-market-values",
+    "licence_stated": "Unknown",
+    "last_updated": "2019-11-29T21:37:05.417Z",
+    "football_files_downloaded": false
+  }
+}

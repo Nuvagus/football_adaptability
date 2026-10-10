@@ -1,0 +1,30 @@
+{
+  "statsbomb": {
+    "matches": 64,
+    "players_with_appearances": 680,
+    "player_match_observations": 1995,
+    "eligible_for_model": 1359,
+    "competitions": [
+      "FIFA World Cup"
+    ],
+    "season_ids_or_names": [
+      "2022"
+    ],
+    "first_match": "2022-11-20",
+    "last_match": "2022-12-18"
+  },
+  "wyscout": {
+    "matches": 64,
+    "players_with_appearances": 604,
+    "player_match_observations": 1790,
+    "eligible_for_model": 0,
+    "competitions": [
+      "World Cup"
+    ],
+    "season_ids_or_names": [
+      "10078"
+    ],
+    "first_match": "2018-06-14",
+    "last_match": "2018-07-15"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "full_pipeline_exit_code": 0,
+  "offline_pipeline_exit_code": 0,
+  "raw_and_parquet_files_compared": 203,
+  "files_changed": [],
+  "offline_elapsed_seconds": 16.22,
+  "synthetic_research_rows": false,
+  "notebook_readers_executed": 3
+}
