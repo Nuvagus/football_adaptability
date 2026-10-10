@@ -1,0 +1,33 @@
+transformation_version: 0.1.0
+minimum_minutes: 30
+minimum_dominant_position_share: 0.8
+exclude_goalkeepers_from_model: true
+primary_sources: [statsbomb, wyscout]
+# Labelled model eligibility additionally requires observed match-specific positions.
+statsbomb:
+  repository: statsbomb/open-data
+  revision: 4b73468fc5b0f1950f9f66fada70ad3a4f9327cb
+  competition_seasons: [[43, 106]]  # Men's FIFA World Cup 2022, complete tournament
+  max_matches: null
+  three_sixty_max_matches: 1  # Separate contextual sample, never full tracking
+wyscout:
+  collection_id: 4415000
+  subset: World_Cup
+transfermarkt:
+  base_url: https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data
+  tables: [players, games, appearances, game_lineups, competitions, clubs]
+  # Keep all player profiles; normalize validation history for this season only.
+  history_season: 2022
+skillcorner:
+  repository: SkillCorner/opendata
+  revision: 4340d274572876239c154c90bc507a9b3250a656
+  max_matches: 1
+  include_extrapolated: false
+metrica:
+  repository: metrica-sports/sample-data
+  revision: e706dd506b360d69d9d123d5b8026e7294b13996
+  games: [1]
+last_row:
+  repository: Friends-of-Tracking-Data-FoTD/Last-Row
+  revision: 72129b58d0b866c21ab895d97b426333330f6294
+  download_observations: false

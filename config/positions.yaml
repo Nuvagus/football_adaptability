@@ -1,0 +1,24 @@
+# Only explicit labels. Broad Wyscout profile roles stay UNKNOWN (except GK).
+classes: [GK, CB, FB_WB, DM, CM, AM, WINGER, FORWARD]
+groups:
+  GK: goalkeeper
+  CB: defence
+  FB_WB: defence
+  DM: midfield
+  CM: midfield
+  AM: midfield
+  WINGER: attack
+  FORWARD: attack
+  UNKNOWN: UNKNOWN
+labels:
+  GK: [Goalkeeper, GK]
+  CB: [Right Center Back, Left Center Back, Center Back, Centre-Back, CB, RCB, LCB]
+  FB_WB: [Right Back, Left Back, Right Wing Back, Left Wing Back, Right-Back, Left-Back, RB, LB, RWB, LWB]
+  DM: [Defensive Midfield, Center Defensive Midfield, Right Defensive Midfield, Left Defensive Midfield, CDM, RDM, LDM, DM]
+  CM: [Central Midfield, Center Midfield, Right Center Midfield, Left Center Midfield, RCM, LCM, CM]
+  AM: [Attacking Midfield, Center Attacking Midfield, Left Attacking Midfield, Right Attacking Midfield, CAM, RAM, LAM, AM]
+  WINGER: [Left Wing, Right Wing, Left Winger, Right Winger, Left Midfield, Right Midfield, LW, RW, LM, RM]
+  FORWARD: [Center Forward, Right Center Forward, Left Center Forward, Centre-Forward, Striker, Second Striker, Secondary Striker, CF, ST, SS]
+side_aliases:
+  left: [LB, LWB, LCB, LDM, LCM, LAM, LW, LM]
+  right: [RB, RWB, RCB, RDM, RCM, RAM, RW, RM]
