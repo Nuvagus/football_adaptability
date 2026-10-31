@@ -1,0 +1,35 @@
+{
+  "command": "python scripts/preprocess_data.py",
+  "returncode": 0,
+  "files_compared": 17,
+  "all_output_bytes_identical": true,
+  "changed_outputs": [],
+  "raw_files_verified": 170,
+  "changed_raw_files": [],
+  "upstream_tables_verified": 33,
+  "changed_upstream_tables": [],
+  "output_sha256": {
+    "data/processed/research/events_player_match_clean.parquet": "d2d23c703e130b3ac61f35acf5a3385d8166912df65f8fc47a95d74e8a6bd210",
+    "data/processed/research/events_player_season.csv": "a58bef083222074fed57f55ef8d162029842bab60a8f8507ee3482346bcbd827",
+    "data/processed/research/events_player_season.parquet": "c7c8869bb316689c3955347606079f39e0ea2b49176a2fed5a8063b5e2153175",
+    "data/processed/research/events_quarantined_matches.parquet": "63131ac3646edf217fa88b8ebd8b04eeb970babb67c9939392f7dcf3cbed5630",
+    "data/processed/research/transfermarkt_player_match_clean.parquet": "4379566b7a8f9fc90c1416a39ac6d552685c2b386cace4c17c5265b9bf5da614",
+    "data/processed/research/transfermarkt_player_season.csv": "1a18b96a084fad9936c731b411cfd1459c897c1d5cf8f193d9e1c1d5d705b4c7",
+    "data/processed/research/transfermarkt_player_season.parquet": "c252056b0ed12cc2e821fd29117b26e260b86f0cea67cde8dc3828828ced27ba",
+    "data/processed/research/transfermarkt_quarantined_matches.parquet": "56b687d07e5a48349a3e4146db8e8bb1c42325512c9a9db30ff32bce5a7b485c",
+    "outputs/reports/week_06_cleaning_issues.csv": "aa7e9f80fd065d09730d3d085254e54d382a8d69304654842cbbde42429608ca",
+    "outputs/reports/week_06_data_dictionary.csv": "a10191b3e2cfdf8e72a2786e2e4e74dc26fae5e2edb1647a717416dad4d53720",
+    "outputs/reports/week_06_feature_availability.csv": "237a9417becbe6ed41f495ebe361b364b6bd11e0b27abde4c0fb5e11fdccf472",
+    "outputs/reports/week_06_feature_groups.json": "501ee62d9efe05b310d8572dbdce1f1bf1ee0196be830b839d2d4485007fdc5a",
+    "outputs/reports/week_06_input_inventory.json": "12ce2a8a7bc3d77f042135b80a4fa6ded3f0744d81d796634fb30158023792f1",
+    "outputs/reports/week_06_input_missingness.csv": "099b2116c43d0b994008a0f72b55b70f697f9db56c63b898b5dc3b4ef1188489",
+    "outputs/reports/week_06_missingness_by_competition_season.csv": "a0fe1d5dd72af8d0697f066c473fe9ff36d870db8510aafc2e4a60a6aa4d6ffa",
+    "outputs/reports/week_06_quality.json": "9c125396f02d6f3c013a3a3569865fe70e4598d1eab8dd881fa76a5af8f37f45",
+    "outputs/reports/week_06_quality.md": "c43a0a8bedae525db7f01b878d41ba1d93bdaae758cd25ef46cf5c3eb152f4ea"
+  },
+  "code_sha256": {
+    "src/positional_adaptability/processing/preprocessing.py": "5cb2bc43a12fe8dd3ee4e9742c498033a0c5637043e3bfc00d8db4b874bea045",
+    "src/positional_adaptability/processing/preprocessing_reports.py": "70b9aadc760efb5fe0147ada10bc3bf334981a54a9394c5431edf7c11f90117a",
+    "config/pipeline.yaml": "5708f45740e1f66b7bba4d15798651a537e8d6094ffce4b7a07c888178af2de1"
+  }
+}

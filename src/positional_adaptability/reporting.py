@@ -332,6 +332,7 @@ def generate_reports(store, statuses):
     )
     quality_text += "Upstream backwards StatsBomb lineup intervals remain in `lineup_intervals_audit.parquet`. Canonical intervals instead follow chronological Starting XI, substitutions, dismissals, Player Off/On, tactical shifts and observed event positions. Unknown intervals remain unknown. Wyscout exact minutes are unavailable: no per-90 denominator is invented. Coordinate outliers are retained and reported, never clipped.\n\n"
     quality_text += "Missingness for every research column: `outputs/reports/missingness.csv`. Original labels, including unresolved broad roles: `POSITION_MAPPING.md`. Full machine-readable validation: `outputs/reports/data_quality.json`."
+    quality_text += "\n\nThe separate [Week 6 quality report](../outputs/reports/week_06_quality.md) covers cleaned appearances, player-season aggregates and competition-season missingness after running the preprocessing stage."
     write_text(root / "docs/DATA_QUALITY_REPORT.md", quality_text)
     n_multi = int(history.is_multi_position_player.sum())
     manual = [s for s, v in statuses.items() if v.get("status") == "manual_access_required"]
@@ -506,4 +507,5 @@ def data_dictionary(store, frame, availability):
         ],
     )
     text += "\n\n`source_file` and `source_record_id` are JSON arrays for aggregated rows; individual normalized rows use scalar strings. Arrays are lineage sets, not parallel positional lists. `ingestion_timestamp` is the latest contributing local retrieval time. `transformation_version` identifies this implementation. Raw payloads preserve provider representation; detailed native schemas and row counts are in `outputs/reports/dataset_inventory.json`."
+    text += "\n\nNew cleaned match and player-season outputs, assist annotations, coverage fields and separate transfer-tier placeholders are documented in the [Week 6 data dictionary](week_06_data_dictionary.md)."
     write_text(store.root / "docs/DATA_DICTIONARY.md", text)

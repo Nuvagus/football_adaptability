@@ -1,0 +1,494 @@
+dataset,feature,dtype,group,description
+events_player_match_clean,source,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,match_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,player_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,competition_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,competition,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,season_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,season,string,metadata_or_label,Explicit mapped tournament year or unchanged Transfermarkt provider season code.
+events_player_match_clean,match_date,datetime64[ns],metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,team_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,team,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,opponent,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,player_name,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,position_basis,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,minutes_basis,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,match_duration_minutes,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,source_file,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,source_record_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,ingestion_timestamp,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,transformation_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,normalized_position,object,metadata_or_label,"Existing eight-class taxonomy or UNKNOWN; season label uses observed interval minutes, ties UNKNOWN."
+events_player_match_clean,position_group,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,source_position,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,minutes_played,float64,metadata_or_label,Source appearance minutes; season total is null if any contributing appearance is missing.
+events_player_match_clean,started,boolean,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,dominant_position_share,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,positions_observed,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,observed_match_positions,int64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,is_generated,boolean,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,completed_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,forward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,backward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,lateral_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,long_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,crosses,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,key_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,passes_into_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,passes_into_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,carries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,successful_dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,shots,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,shots_on_target,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,goals,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,events_in_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,events_in_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,tackles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,interceptions,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,pressures,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,blocks,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,clearances,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,defensive_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,aerial_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,ball_recoveries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,carry_distance,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,xg,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_match_clean,average_pass_length,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,average_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,average_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,median_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,median_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,x_std,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,y_std,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,average_pass_origin_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,average_pass_origin_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,average_pass_destination_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,average_pass_destination_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,pass_completion_pct,float64,derived_performance,100 * completed_passes / passes; null for missing components or zero attempts.
+events_player_match_clean,located_events,int64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,coordinate_complete_passes,int64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,eligible_for_model,bool,metadata_or_label,Existing match-level 30-minute / 80%-dominant-position outfield rule plus registry identity integrity.
+events_player_match_clean,passes_per90,float64,derived_performance,90 * passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,completed_passes_per90,float64,derived_performance,90 * completed_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,forward_passes_per90,float64,derived_performance,90 * forward_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,backward_passes_per90,float64,derived_performance,90 * backward_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,lateral_passes_per90,float64,derived_performance,90 * lateral_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,long_passes_per90,float64,derived_performance,90 * long_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,crosses_per90,float64,derived_performance,90 * crosses / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,key_passes_per90,float64,derived_performance,90 * key_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,passes_into_final_third_per90,float64,derived_performance,90 * passes_into_final_third / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,passes_into_penalty_area_per90,float64,derived_performance,90 * passes_into_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,carries_per90,float64,derived_performance,90 * carries / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,dribbles_per90,float64,derived_performance,90 * dribbles / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,successful_dribbles_per90,float64,derived_performance,90 * successful_dribbles / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,shots_per90,float64,derived_performance,90 * shots / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,shots_on_target_per90,float64,derived_performance,90 * shots_on_target / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,goals_per90,float64,derived_performance,90 * goals / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,events_in_final_third_per90,float64,derived_performance,90 * events_in_final_third / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,events_in_penalty_area_per90,float64,derived_performance,90 * events_in_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,tackles_per90,float64,derived_performance,90 * tackles / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,interceptions_per90,float64,derived_performance,90 * interceptions / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,pressures_per90,float64,derived_performance,90 * pressures / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,blocks_per90,float64,derived_performance,90 * blocks / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,clearances_per90,float64,derived_performance,90 * clearances / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,defensive_duels_per90,float64,derived_performance,90 * defensive_duels / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,aerial_duels_per90,float64,derived_performance,90 * aerial_duels / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,ball_recoveries_per90,float64,derived_performance,90 * ball_recoveries / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,carry_distance_per90,float64,derived_performance,90 * carry_distance / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,xg_per90,float64,derived_performance,90 * xg / minutes_played; null without a positive measured denominator or numerator.
+events_player_match_clean,assists,float64,observed_measurement,StatsBomb pass.goal_assist; Wyscout explicit tag 301; Transfermarkt reported appearance assists. Shootouts excluded for event sources.
+events_player_match_clean,competition_type,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,input_row,int64,metadata_or_label,"Zero-based row number in the prepared upstream input, for tracing cleaning decisions."
+events_player_match_clean,source_season,string,metadata_or_label,Original source season label before normalization.
+events_player_match_clean,season_definition,object,metadata_or_label,States whether season is an explicit tournament year or provider code.
+events_player_match_clean,competition_key,string,metadata_or_label,"Source + ':' + native competition ID; includes cups/tournaments, not only leagues."
+events_player_match_clean,season_key,string,metadata_or_label,Source-qualified competition + ':' + native season ID.
+events_player_match_clean,season_date_outlier,boolean,metadata_or_label,Date outside expected season-year window; domestic provider exceptions retained for review.
+events_player_match_clean,canonical_player_id,string,metadata_or_label,Source-qualified player ID; does not merge people across providers.
+events_player_match_clean,identity_in_registry,bool,metadata_or_label,Exact source/player pair found in existing identity map; no name-based linking.
+events_player_match_clean,normalized_player_name,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,yellow_cards,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,red_cards,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,preprocessing_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_match_clean,transfer_destination_tier,Int64,metadata_or_label,"Nullable integer, currently all null: no configured tiers or dated transfers exist."
+events_player_match_clean,transfer_tier_status,object,metadata_or_label,Why the separate transfer destination label is unavailable.
+events_player_match_clean,position_model_exclusion_reasons,object,metadata_or_label,"Semicolon-separated, nonexclusive reasons; appearance is retained in the cleaned table."
+events_player_match_clean,assists_per90,float64,derived_performance,90 * assists / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,source,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,competition_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,season_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,player_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,canonical_player_id,object,metadata_or_label,Source-qualified player ID; does not merge people across providers.
+events_player_season,competition_key,object,metadata_or_label,"Source + ':' + native competition ID; includes cups/tournaments, not only leagues."
+events_player_season,competition,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,competition_type,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,season_key,object,metadata_or_label,Source-qualified competition + ':' + native season ID.
+events_player_season,season,object,metadata_or_label,Explicit mapped tournament year or unchanged Transfermarkt provider season code.
+events_player_season,season_definition,object,metadata_or_label,States whether season is an explicit tournament year or provider code.
+events_player_season,preprocessing_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,player_name,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,appearances,int64,metadata_or_label,Count of retained real appearances in this source/competition/season; not scheduled fixtures.
+events_player_season,starts,int64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,team_ids,object,metadata_or_label,Sorted JSON list of clubs/national teams actually observed within this player-season.
+events_player_season,team_count,int64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,multiple_teams_observed,bool,metadata_or_label,Multiple teams in the observed data; does not assert a transfer or destination tier.
+events_player_season,player_name_variants,int64,metadata_or_label,Count of distinct display names within this player-season; never a merge key.
+events_player_season,first_match_date,datetime64[ns],metadata_or_label,Earliest contributing match date; season aggregates are usable only after last_match_date.
+events_player_season,last_match_date,datetime64[ns],metadata_or_label,Latest contributing match date; do not use full-season features before this date.
+events_player_season,minutes_played,float64,metadata_or_label,Source appearance minutes; season total is null if any contributing appearance is missing.
+events_player_season,minutes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,eligible_position_model_matches,int64,metadata_or_label,Count of this season's matches passing the position-label rule; not a season target.
+events_player_season,normalized_position,object,metadata_or_label,"Existing eight-class taxonomy or UNKNOWN; season label uses observed interval minutes, ties UNKNOWN."
+events_player_season,dominant_position_share,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,observed_positions,object,metadata_or_label,Known roles with positive observed interval minutes in this season.
+events_player_season,has_multiple_observed_positions,bool,metadata_or_label,Descriptive exposure flag; not a validated positional adaptability target.
+events_player_season,position_basis,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,reported_position_labels,object,metadata_or_label,"Normalized match/starting labels, including UNKNOWN; not interval exposure."
+events_player_season,identity_in_registry,bool,metadata_or_label,Exact source/player pair found in existing identity map; no name-based linking.
+events_player_season,season_date_outlier_matches,int64,metadata_or_label,Number of retained flagged dates within this provider season.
+events_player_season,transfer_destination_tier,Int64,metadata_or_label,"Nullable integer, currently all null: no configured tiers or dated transfers exist."
+events_player_season,transfer_tier_status,object,metadata_or_label,Why the separate transfer destination label is unavailable.
+events_player_season,is_generated,bool,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,source_file,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,source_record_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,ingestion_timestamp,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,transformation_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+events_player_season,passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,completed_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,completed_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,forward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,forward_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,backward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,backward_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,lateral_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,lateral_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,long_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,long_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,crosses,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,crosses_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,key_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,key_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,passes_into_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,passes_into_final_third_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,passes_into_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,passes_into_penalty_area_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,carries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,carries_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,dribbles_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,successful_dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,successful_dribbles_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,shots,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,shots_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,shots_on_target,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,shots_on_target_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,goals,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,goals_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,events_in_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,events_in_final_third_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,events_in_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,events_in_penalty_area_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,tackles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,tackles_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,interceptions,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,interceptions_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,pressures,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,pressures_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,blocks,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,blocks_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,clearances,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,clearances_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,defensive_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,defensive_duels_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,aerial_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,aerial_duels_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,ball_recoveries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,ball_recoveries_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,assists,float64,observed_measurement,StatsBomb pass.goal_assist; Wyscout explicit tag 301; Transfermarkt reported appearance assists. Shootouts excluded for event sources.
+events_player_season,assists_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,xg,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,xg_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,carry_distance,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+events_player_season,carry_distance_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+events_player_season,passes_per90,float64,derived_performance,90 * passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,completed_passes_per90,float64,derived_performance,90 * completed_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,forward_passes_per90,float64,derived_performance,90 * forward_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,backward_passes_per90,float64,derived_performance,90 * backward_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,lateral_passes_per90,float64,derived_performance,90 * lateral_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,long_passes_per90,float64,derived_performance,90 * long_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,crosses_per90,float64,derived_performance,90 * crosses / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,key_passes_per90,float64,derived_performance,90 * key_passes / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,passes_into_final_third_per90,float64,derived_performance,90 * passes_into_final_third / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,passes_into_penalty_area_per90,float64,derived_performance,90 * passes_into_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,carries_per90,float64,derived_performance,90 * carries / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,dribbles_per90,float64,derived_performance,90 * dribbles / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,successful_dribbles_per90,float64,derived_performance,90 * successful_dribbles / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,shots_per90,float64,derived_performance,90 * shots / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,shots_on_target_per90,float64,derived_performance,90 * shots_on_target / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,goals_per90,float64,derived_performance,90 * goals / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,events_in_final_third_per90,float64,derived_performance,90 * events_in_final_third / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,events_in_penalty_area_per90,float64,derived_performance,90 * events_in_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,tackles_per90,float64,derived_performance,90 * tackles / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,interceptions_per90,float64,derived_performance,90 * interceptions / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,pressures_per90,float64,derived_performance,90 * pressures / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,blocks_per90,float64,derived_performance,90 * blocks / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,clearances_per90,float64,derived_performance,90 * clearances / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,defensive_duels_per90,float64,derived_performance,90 * defensive_duels / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,aerial_duels_per90,float64,derived_performance,90 * aerial_duels / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,ball_recoveries_per90,float64,derived_performance,90 * ball_recoveries / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,assists_per90,float64,derived_performance,90 * assists / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,xg_per90,float64,derived_performance,90 * xg / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,carry_distance_per90,float64,derived_performance,90 * carry_distance / minutes_played; null without a positive measured denominator or numerator.
+events_player_season,pass_completion_pct,float64,derived_performance,100 * completed_passes / passes; null for missing components or zero attempts.
+transfermarkt_player_match_clean,appearance_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,match_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,player_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,team_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,match_date,datetime64[ns],metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,player_name,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,competition_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,yellow_cards,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,red_cards,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,goals,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,assists,float64,observed_measurement,StatsBomb pass.goal_assist; Wyscout explicit tag 301; Transfermarkt reported appearance assists. Shootouts excluded for event sources.
+transfermarkt_player_match_clean,minutes_played,float64,metadata_or_label,Source appearance minutes; season total is null if any contributing appearance is missing.
+transfermarkt_player_match_clean,source,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,source_file,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,source_record_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,ingestion_timestamp,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,transformation_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,position,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,type,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,game_lineups_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,source_position,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,source_position_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,normalized_position,object,metadata_or_label,"Existing eight-class taxonomy or UNKNOWN; season label uses observed interval minutes, ties UNKNOWN."
+transfermarkt_player_match_clean,position_group,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,position_side,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,started,boolean,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,position_basis,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,position_start_minute,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,position_end_minute,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,minutes_basis,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,season,string,metadata_or_label,Explicit mapped tournament year or unchanged Transfermarkt provider season code.
+transfermarkt_player_match_clean,context_conflict,bool,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,team,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,season_id,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,competition,string,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,competition_type,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,country_name,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,is_generated,boolean,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,input_row,int64,metadata_or_label,"Zero-based row number in the prepared upstream input, for tracing cleaning decisions."
+transfermarkt_player_match_clean,source_season,string,metadata_or_label,Original source season label before normalization.
+transfermarkt_player_match_clean,season_definition,object,metadata_or_label,States whether season is an explicit tournament year or provider code.
+transfermarkt_player_match_clean,competition_key,string,metadata_or_label,"Source + ':' + native competition ID; includes cups/tournaments, not only leagues."
+transfermarkt_player_match_clean,season_key,string,metadata_or_label,Source-qualified competition + ':' + native season ID.
+transfermarkt_player_match_clean,season_date_outlier,boolean,metadata_or_label,Date outside expected season-year window; domestic provider exceptions retained for review.
+transfermarkt_player_match_clean,canonical_player_id,string,metadata_or_label,Source-qualified player ID; does not merge people across providers.
+transfermarkt_player_match_clean,identity_in_registry,bool,metadata_or_label,Exact source/player pair found in existing identity map; no name-based linking.
+transfermarkt_player_match_clean,normalized_player_name,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,match_duration_minutes,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,dominant_position_share,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,completed_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,forward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,backward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,lateral_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,long_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,crosses,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,key_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,passes_into_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,passes_into_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,carries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,successful_dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,shots,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,shots_on_target,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,events_in_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,events_in_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,tackles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,interceptions,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,pressures,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,blocks,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,clearances,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,defensive_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,aerial_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,ball_recoveries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,xg,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,carry_distance,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_match_clean,average_pass_length,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,average_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,average_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,median_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,median_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,x_std,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,y_std,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,average_pass_origin_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,average_pass_origin_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,average_pass_destination_x,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,average_pass_destination_y,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,pass_completion_pct,float64,derived_performance,100 * completed_passes / passes; null for missing components or zero attempts.
+transfermarkt_player_match_clean,preprocessing_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_match_clean,transfer_destination_tier,Int64,metadata_or_label,"Nullable integer, currently all null: no configured tiers or dated transfers exist."
+transfermarkt_player_match_clean,transfer_tier_status,object,metadata_or_label,Why the separate transfer destination label is unavailable.
+transfermarkt_player_match_clean,position_model_exclusion_reasons,object,metadata_or_label,"Semicolon-separated, nonexclusive reasons; appearance is retained in the cleaned table."
+transfermarkt_player_match_clean,eligible_for_model,bool,metadata_or_label,Existing match-level 30-minute / 80%-dominant-position outfield rule plus registry identity integrity.
+transfermarkt_player_match_clean,passes_per90,float64,derived_performance,90 * passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,completed_passes_per90,float64,derived_performance,90 * completed_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,forward_passes_per90,float64,derived_performance,90 * forward_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,backward_passes_per90,float64,derived_performance,90 * backward_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,lateral_passes_per90,float64,derived_performance,90 * lateral_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,long_passes_per90,float64,derived_performance,90 * long_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,crosses_per90,float64,derived_performance,90 * crosses / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,key_passes_per90,float64,derived_performance,90 * key_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,passes_into_final_third_per90,float64,derived_performance,90 * passes_into_final_third / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,passes_into_penalty_area_per90,float64,derived_performance,90 * passes_into_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,carries_per90,float64,derived_performance,90 * carries / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,dribbles_per90,float64,derived_performance,90 * dribbles / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,successful_dribbles_per90,float64,derived_performance,90 * successful_dribbles / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,shots_per90,float64,derived_performance,90 * shots / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,shots_on_target_per90,float64,derived_performance,90 * shots_on_target / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,goals_per90,float64,derived_performance,90 * goals / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,events_in_final_third_per90,float64,derived_performance,90 * events_in_final_third / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,events_in_penalty_area_per90,float64,derived_performance,90 * events_in_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,tackles_per90,float64,derived_performance,90 * tackles / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,interceptions_per90,float64,derived_performance,90 * interceptions / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,pressures_per90,float64,derived_performance,90 * pressures / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,blocks_per90,float64,derived_performance,90 * blocks / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,clearances_per90,float64,derived_performance,90 * clearances / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,defensive_duels_per90,float64,derived_performance,90 * defensive_duels / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,aerial_duels_per90,float64,derived_performance,90 * aerial_duels / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,ball_recoveries_per90,float64,derived_performance,90 * ball_recoveries / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,assists_per90,float64,derived_performance,90 * assists / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,xg_per90,float64,derived_performance,90 * xg / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_match_clean,carry_distance_per90,float64,derived_performance,90 * carry_distance / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,source,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,competition_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,season_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,player_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,canonical_player_id,object,metadata_or_label,Source-qualified player ID; does not merge people across providers.
+transfermarkt_player_season,competition_key,object,metadata_or_label,"Source + ':' + native competition ID; includes cups/tournaments, not only leagues."
+transfermarkt_player_season,competition,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,competition_type,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,season_key,object,metadata_or_label,Source-qualified competition + ':' + native season ID.
+transfermarkt_player_season,season,object,metadata_or_label,Explicit mapped tournament year or unchanged Transfermarkt provider season code.
+transfermarkt_player_season,season_definition,object,metadata_or_label,States whether season is an explicit tournament year or provider code.
+transfermarkt_player_season,preprocessing_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,player_name,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,appearances,int64,metadata_or_label,Count of retained real appearances in this source/competition/season; not scheduled fixtures.
+transfermarkt_player_season,starts,int64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,team_ids,object,metadata_or_label,Sorted JSON list of clubs/national teams actually observed within this player-season.
+transfermarkt_player_season,team_count,int64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,multiple_teams_observed,bool,metadata_or_label,Multiple teams in the observed data; does not assert a transfer or destination tier.
+transfermarkt_player_season,player_name_variants,int64,metadata_or_label,Count of distinct display names within this player-season; never a merge key.
+transfermarkt_player_season,first_match_date,datetime64[ns],metadata_or_label,Earliest contributing match date; season aggregates are usable only after last_match_date.
+transfermarkt_player_season,last_match_date,datetime64[ns],metadata_or_label,Latest contributing match date; do not use full-season features before this date.
+transfermarkt_player_season,minutes_played,float64,metadata_or_label,Source appearance minutes; season total is null if any contributing appearance is missing.
+transfermarkt_player_season,minutes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,eligible_position_model_matches,int64,metadata_or_label,Count of this season's matches passing the position-label rule; not a season target.
+transfermarkt_player_season,normalized_position,object,metadata_or_label,"Existing eight-class taxonomy or UNKNOWN; season label uses observed interval minutes, ties UNKNOWN."
+transfermarkt_player_season,dominant_position_share,float64,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,observed_positions,object,metadata_or_label,Known roles with positive observed interval minutes in this season.
+transfermarkt_player_season,has_multiple_observed_positions,bool,metadata_or_label,Descriptive exposure flag; not a validated positional adaptability target.
+transfermarkt_player_season,position_basis,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,reported_position_labels,object,metadata_or_label,"Normalized match/starting labels, including UNKNOWN; not interval exposure."
+transfermarkt_player_season,identity_in_registry,bool,metadata_or_label,Exact source/player pair found in existing identity map; no name-based linking.
+transfermarkt_player_season,season_date_outlier_matches,int64,metadata_or_label,Number of retained flagged dates within this provider season.
+transfermarkt_player_season,transfer_destination_tier,Int64,metadata_or_label,"Nullable integer, currently all null: no configured tiers or dated transfers exist."
+transfermarkt_player_season,transfer_tier_status,object,metadata_or_label,Why the separate transfer destination label is unavailable.
+transfermarkt_player_season,is_generated,bool,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,source_file,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,source_record_id,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,ingestion_timestamp,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,transformation_version,object,metadata_or_label,Preserved source/context field; see docs/DATA_DICTIONARY.md and the upstream schema inventory.
+transfermarkt_player_season,passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,completed_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,completed_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,forward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,forward_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,backward_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,backward_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,lateral_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,lateral_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,long_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,long_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,crosses,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,crosses_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,key_passes,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,key_passes_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,passes_into_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,passes_into_final_third_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,passes_into_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,passes_into_penalty_area_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,carries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,carries_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,dribbles_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,successful_dribbles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,successful_dribbles_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,shots,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,shots_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,shots_on_target,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,shots_on_target_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,goals,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,goals_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,events_in_final_third,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,events_in_final_third_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,events_in_penalty_area,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,events_in_penalty_area_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,tackles,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,tackles_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,interceptions,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,interceptions_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,pressures,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,pressures_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,blocks,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,blocks_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,clearances,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,clearances_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,defensive_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,defensive_duels_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,aerial_duels,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,aerial_duels_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,ball_recoveries,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,ball_recoveries_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,assists,float64,observed_measurement,StatsBomb pass.goal_assist; Wyscout explicit tag 301; Transfermarkt reported appearance assists. Shootouts excluded for event sources.
+transfermarkt_player_season,assists_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,xg,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,xg_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,carry_distance,float64,observed_measurement,Provider-defined observed metric; season totals require all contributing matches. Definitions and units: docs/DATA_DICTIONARY.md.
+transfermarkt_player_season,carry_distance_observed_matches,int64,coverage,Number of contributing appearances with this metric measured; compare with appearances.
+transfermarkt_player_season,passes_per90,float64,derived_performance,90 * passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,completed_passes_per90,float64,derived_performance,90 * completed_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,forward_passes_per90,float64,derived_performance,90 * forward_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,backward_passes_per90,float64,derived_performance,90 * backward_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,lateral_passes_per90,float64,derived_performance,90 * lateral_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,long_passes_per90,float64,derived_performance,90 * long_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,crosses_per90,float64,derived_performance,90 * crosses / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,key_passes_per90,float64,derived_performance,90 * key_passes / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,passes_into_final_third_per90,float64,derived_performance,90 * passes_into_final_third / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,passes_into_penalty_area_per90,float64,derived_performance,90 * passes_into_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,carries_per90,float64,derived_performance,90 * carries / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,dribbles_per90,float64,derived_performance,90 * dribbles / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,successful_dribbles_per90,float64,derived_performance,90 * successful_dribbles / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,shots_per90,float64,derived_performance,90 * shots / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,shots_on_target_per90,float64,derived_performance,90 * shots_on_target / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,goals_per90,float64,derived_performance,90 * goals / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,events_in_final_third_per90,float64,derived_performance,90 * events_in_final_third / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,events_in_penalty_area_per90,float64,derived_performance,90 * events_in_penalty_area / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,tackles_per90,float64,derived_performance,90 * tackles / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,interceptions_per90,float64,derived_performance,90 * interceptions / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,pressures_per90,float64,derived_performance,90 * pressures / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,blocks_per90,float64,derived_performance,90 * blocks / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,clearances_per90,float64,derived_performance,90 * clearances / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,defensive_duels_per90,float64,derived_performance,90 * defensive_duels / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,aerial_duels_per90,float64,derived_performance,90 * aerial_duels / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,ball_recoveries_per90,float64,derived_performance,90 * ball_recoveries / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,assists_per90,float64,derived_performance,90 * assists / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,xg_per90,float64,derived_performance,90 * xg / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,carry_distance_per90,float64,derived_performance,90 * carry_distance / minutes_played; null without a positive measured denominator or numerator.
+transfermarkt_player_season,pass_completion_pct,float64,derived_performance,100 * completed_passes / passes; null for missing components or zero attempts.

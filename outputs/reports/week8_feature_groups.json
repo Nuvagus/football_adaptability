@@ -1,0 +1,77 @@
+{
+  "statsbomb_candidate_count_rates": [
+    "passes_per90",
+    "completed_passes_per90",
+    "forward_passes_per90",
+    "backward_passes_per90",
+    "lateral_passes_per90",
+    "long_passes_per90",
+    "crosses_per90",
+    "key_passes_per90",
+    "passes_into_final_third_per90",
+    "passes_into_penalty_area_per90",
+    "carries_per90",
+    "dribbles_per90",
+    "successful_dribbles_per90",
+    "shots_per90",
+    "shots_on_target_per90",
+    "goals_per90",
+    "tackles_per90",
+    "interceptions_per90",
+    "pressures_per90",
+    "blocks_per90",
+    "clearances_per90",
+    "ball_recoveries_per90",
+    "assists_per90"
+  ],
+  "statsbomb_noncount_rates": [
+    "xg_per90",
+    "carry_distance_per90"
+  ],
+  "statsbomb_percentage": [
+    "pass_completion_pct"
+  ],
+  "wyscout_per90": [],
+  "transfermarkt_separate_rates": [
+    "goals_per90",
+    "assists_per90"
+  ],
+  "excluded_legacy_metrics": [
+    "aerial_duels",
+    "defensive_duels",
+    "events_in_final_third",
+    "events_in_penalty_area"
+  ],
+  "analysis_profile_metrics": [
+    "shots_per90",
+    "completed_passes_per90",
+    "key_passes_per90",
+    "successful_dribbles_per90",
+    "tackles_per90",
+    "interceptions_per90",
+    "clearances_per90",
+    "ball_recoveries_per90",
+    "pressures_per90",
+    "carries_per90"
+  ],
+  "never_predictors": [
+    "source",
+    "match_id",
+    "player_id",
+    "source",
+    "competition_id",
+    "season_id",
+    "player_id",
+    "canonical_player_id",
+    "player_name",
+    "source_position",
+    "normalized_position",
+    "position_category",
+    "position_group",
+    "dominant_position_share",
+    "eligible_for_model",
+    "eligible_for_positional_analysis",
+    "position_basis"
+  ],
+  "policy": "Explicit provider-specific allowlists only; all unlisted columns are metadata or excluded. Fit future preprocessing on training data only."
+}

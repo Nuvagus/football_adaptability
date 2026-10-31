@@ -78,7 +78,16 @@ def main(default_stage="all"):
     parser.add_argument("--source", choices=list(load_registry()))
     parser.add_argument(
         "--stage",
-        choices=["all", "download", "normalize", "features", "research", "validate", "reports"],
+        choices=[
+            "all",
+            "download",
+            "normalize",
+            "features",
+            "research",
+            "preprocess",
+            "validate",
+            "reports",
+        ],
         default=default_stage,
     )
     parser.add_argument(
@@ -134,6 +143,13 @@ def main(default_stage="all"):
         from positional_adaptability.reporting import generate_reports
 
         generate_reports(store, statuses)
+    if args.stage in {"all", "preprocess"}:
+        if failures:
+            LOG.error("Preprocessing skipped because upstream stages failed")
+        else:
+            from positional_adaptability.processing.preprocessing import run_preprocessing
+
+            run_preprocessing(store)
     if failures:
         LOG.error("Failed sources: %s; see outputs/reports/source_status.json", ", ".join(failures))
         return 1

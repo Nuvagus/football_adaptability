@@ -15,7 +15,7 @@ Generated from real processed records. Validation fails on broken keys, missing 
 | unknown_position_intervals | {'statsbomb': 17, 'wyscout': 1661} |
 | source_contamination | False |
 | synthetic_research_rows | False |
-| validation_timestamp | 2026-10-10T08:47:25.236137+00:00 |
+| validation_timestamp | 2026-10-24T08:17:02.085112+00:00 |
 | transformation_version | 0.1.0 |
 
 ## Source event checks
@@ -61,6 +61,8 @@ Generated from real processed records. Validation fails on broken keys, missing 
 Upstream backwards StatsBomb lineup intervals remain in `lineup_intervals_audit.parquet`. Canonical intervals instead follow chronological Starting XI, substitutions, dismissals, Player Off/On, tactical shifts and observed event positions. Unknown intervals remain unknown. Wyscout exact minutes are unavailable: no per-90 denominator is invented. Coordinate outliers are retained and reported, never clipped.
 
 Missingness for every research column: `outputs/reports/missingness.csv`. Original labels, including unresolved broad roles: `POSITION_MAPPING.md`. Full machine-readable validation: `outputs/reports/data_quality.json`.
+
+The separate [Week 6 quality report](../outputs/reports/week_06_quality.md) covers cleaned appearances, player-season aggregates and competition-season missingness after running the preprocessing stage.
 
 Data source: **StatsBomb** (and Wyscout for the indicated comparison tables).
 

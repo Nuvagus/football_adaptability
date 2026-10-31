@@ -1,0 +1,95 @@
+{
+  "lint": {
+    "command": "python -m ruff check .",
+    "returncode": 0,
+    "output": "All checks passed!"
+  },
+  "format": {
+    "command": "python -m ruff format --check .",
+    "returncode": 0,
+    "output": "67 files already formatted"
+  },
+  "tests": {
+    "command": "python -m pytest -q -p no:cacheprovider --basetemp=outputs/logs/pytest-week8-recorded",
+    "returncode": 0,
+    "output": ".....................................................................    [100%]\n69 passed in 6.23s"
+  },
+  "figure_visual_review": "All four PNGs inspected: readable axes, denominators, missing-value handling, and attribution.",
+  "analysis_command": "python scripts/analyze_positions.py",
+  "repeatability": {
+    "compared_files": 24,
+    "byte_identical": true,
+    "sha256": {
+      "outputs/reports/week8_dataset_inventory.csv": "62b3e12bf6b06e25e16677875d44a1a8d64097315c5c53998963560e950b89d8",
+      "outputs/reports/week8_data_quality.csv": "a284d9719a8125c8fb0f098f245cc55951c9d0cf637cd2912d8fca21cd65b374",
+      "outputs/reports/week8_feature_groups.json": "6532a437e4cdd3cbc38c6317867f19c55a45dd50018bfab0ae20460c832a01f5",
+      "outputs/reports/week8_metric_separation.csv": "9e4b3ba2d6c44b5c20c0ff87156354735df120ee7dfdcee00fbc9d6b45cc8b64",
+      "outputs/reports/week8_outlier_summary.csv": "22b7d43f9c6fe1309bcf4dd290c8abc03f4a04a74e2c651235b71ec2b8d1b08a",
+      "outputs/reports/week8_position_counts.csv": "2fb4337beee1b320df0ed330f49b3e67074cefd44a169097cf3a0945c6acf052",
+      "outputs/reports/week8_position_summary.csv": "1600a0b176a19308d7be8e569b15dc076b00bf41030d0d9a8b8ff992df3b89f9",
+      "outputs/reports/week8_profile_overlap.csv": "82c5c6f22e48461a618a2b35d7397577cf9eebc8f1691f4e4df2ad7059f3b9b5",
+      "outputs/reports/week8_standardization.csv": "c7596876f3dd507819371226f6a692528657fd38259786cf49813f4db3cfb886",
+      "outputs/reports/week8_standardized_profiles.csv": "6f62be1e67b7c5fcf8e60631fc82ad83eb1c27e5dd89b03346885a5f52b337df",
+      "outputs/reports/week8_validation.json": "05ada23db737d67b273299beddcb0bd247feee80120b9af578b73990d9e991df",
+      "outputs/figures/week8/week8_per90_boxplots.png": "24ddc4e53750c3b9338d50a9fbf789c3c35e0b51351b545c948df3552745a053",
+      "outputs/figures/week8/week8_per90_medians.png": "3c184d3a76115902558b9185e4a2ab9ff75f35aedf680efbf7657f36f86e0038",
+      "outputs/figures/week8/week8_positional_distribution.png": "3f274a07dd0154541d8c5557c5e80e46635c8435cd132d44301db861e6ba5684",
+      "outputs/figures/week8/week8_positional_heatmap.png": "ac2a5b9cbcec968e5dbd61ac1b8ff68d8f3b2eb6144dbd035b79582955990cf4",
+      "data/processed/research/player_per90_features.csv": "1a224e210c9cc53b8e3c6df0872ebebd5f8ea8f2d9612f66266b5bd56f998e64",
+      "data/processed/research/player_per90_features.parquet": "4951ecf2a39508c59dd1dbf46fd09593ac66234ef5db76f2925279bd77783315",
+      "data/processed/research/player_season_per90_features.csv": "0002b5d75a08db3c25ecb2cf262095f743ac2a86cb427044e47175d562ebc165",
+      "data/processed/research/player_season_per90_features.parquet": "ff37d906a188f9564c894509fc47e31f67d45173d105164d0a7d088034af63c1",
+      "data/processed/research/transfermarkt_per90_features.csv": "cc0177a6536411960f71ed5416122d9b055425c5de3463144c45306facc8b75f",
+      "data/processed/research/transfermarkt_per90_features.parquet": "76f686eddf8c42b42d45a7d23c1b746d4f1b7b30f8112a7a8c2cfb4cad497e4d",
+      "data/processed/research/transfermarkt_season_per90_features.csv": "1a18b96a084fad9936c731b411cfd1459c897c1d5cf8f193d9e1c1d5d705b4c7",
+      "data/processed/research/transfermarkt_season_per90_features.parquet": "c252056b0ed12cc2e821fd29117b26e260b86f0cea67cde8dc3828828ced27ba",
+      "data/processed/research/week8_per90_outliers.csv": "b0533c012609f4369a1befd579c547f9a94fd7149e93081457ec947bbf2d22d5"
+    }
+  },
+  "pipeline_exit_codes": [
+    0,
+    0
+  ],
+  "output_integrity": {
+    "player_per90_features": {
+      "rows": 3785,
+      "csv_parquet_values_match": true
+    },
+    "player_season_per90_features": {
+      "rows": 1284,
+      "csv_parquet_values_match": true
+    },
+    "transfermarkt_per90_features": {
+      "rows": 143562,
+      "csv_parquet_values_match": true
+    },
+    "transfermarkt_season_per90_features": {
+      "rows": 13956,
+      "csv_parquet_values_match": true
+    }
+  },
+  "figures": {
+    "week8_per90_boxplots.png": {
+      "height": 1530,
+      "width": 2550,
+      "valid_png": true
+    },
+    "week8_per90_medians.png": {
+      "height": 1530,
+      "width": 2550,
+      "valid_png": true
+    },
+    "week8_positional_distribution.png": {
+      "height": 850,
+      "width": 2040,
+      "valid_png": true
+    },
+    "week8_positional_heatmap.png": {
+      "height": 1190,
+      "width": 2380,
+      "valid_png": true
+    }
+  },
+  "preexisting_changes_preserved": true,
+  "all_checks_passed": true
+}

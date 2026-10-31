@@ -3,6 +3,18 @@ minimum_minutes: 30
 minimum_dominant_position_share: 0.8
 exclude_goalkeepers_from_model: true
 primary_sources: [statsbomb, wyscout]
+preprocessing:
+  version: week06-v1
+  # Opaque provider season IDs need explicit, inspected labels. Never infer a
+  # domestic season from the calendar year of an individual match.
+  season_labels:
+    statsbomb: {"43:106": "2022"}
+    wyscout: {"28:10078": "2018"}
+  # No additional season exposure threshold: retain every observed player.
+  # Match eligibility reuses minimum_minutes / minimum_dominant_position_share.
+  transfer_tiers:
+    status: unavailable
+    reason: No UEFA ranking snapshot, tier thresholds or dated transfer observations exist in this checkout.
 # Labelled model eligibility additionally requires observed match-specific positions.
 statsbomb:
   repository: statsbomb/open-data

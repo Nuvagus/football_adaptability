@@ -75,9 +75,32 @@ python scripts/build_research_dataset.py
 python scripts/validate_data.py
 python scripts/run_pipeline.py --offline
 python scripts/verify_project.py
+python scripts/preprocess_data.py
 ```
 
+Week 6 adds an offline cleaning stage over the existing local tables. It produces
+3,785 cleaned event appearances and 1,284 event player-season summaries, plus
+143,562 Transfermarkt validation appearances and 13,956 player-season summaries.
+The existing position-label rule selects 1,359 event appearances. See the
+[Week 6 methodology](docs/week_06_preprocessing.md),
+[quality report](outputs/reports/week_06_quality.md) and
+[data dictionary](docs/week_06_data_dictionary.md). The full pipeline runs this
+stage automatically; `scripts/preprocess_data.py` reruns it without downloads.
+This checkout contains no matched Sofascore panel or UEFA tier configuration;
+transfer destination tiers remain unset.
+
 `--force` rebuilds processed stages, never raw downloads. Edit [pipeline.yaml](config/pipeline.yaml) to change coverage and eligibility thresholds. The Wyscout download includes the full published archive; only its configured `World_Cup` member is normalized. Transfermarkt downloads the six configured published tables and filters match history to its provider season `2022`. Other seasons remain untouched in raw files.
+
+## Week 8 positional analysis
+
+Run `python scripts/analyze_positions.py` after the existing Week 6 preprocessing.
+This offline stage validates per-90 coverage, reuses season aggregation, keeps
+providers separate, and produces four positional figures plus quality tables.
+See the [repository review](docs/week_08_repository_review.md) and
+[generated findings](outputs/reports/week8_analysis.md) for actual counts,
+metric definitions, missingness and limits. CSV/Parquet derivatives are local
+under `data/processed/research/*per90_features.*`; the report and aggregate
+figures are versioned. No additional dependencies or ML models are introduced.
 
 ## Output datasets
 

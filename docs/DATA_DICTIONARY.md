@@ -170,3 +170,5 @@ Only the PERFORMANCE_FEATURES allowlist may later be considered as predictors. `
 | pass_completion_pct | supported | supported |
 
 `source_file` and `source_record_id` are JSON arrays for aggregated rows; individual normalized rows use scalar strings. Arrays are lineage sets, not parallel positional lists. `ingestion_timestamp` is the latest contributing local retrieval time. `transformation_version` identifies this implementation. Raw payloads preserve provider representation; detailed native schemas and row counts are in `outputs/reports/dataset_inventory.json`.
+
+New cleaned match and player-season outputs, assist annotations, coverage fields and separate transfer-tier placeholders are documented in the [Week 6 data dictionary](week_06_data_dictionary.md).

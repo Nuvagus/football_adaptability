@@ -1,0 +1,117 @@
+{
+  "events": {
+    "input_rows": 3785,
+    "exact_duplicate_rows_removed": 0,
+    "quarantined_rows": 0,
+    "clean_rows": 3785,
+    "invalid_cell_actions": 0,
+    "quarantine_reasons": {},
+    "model_exclusions_nonexclusive": {
+      "source_outside_primary_research": 0,
+      "minutes_unavailable": 1790,
+      "below_minimum_minutes": 348,
+      "unknown_position": 1790,
+      "position_not_observed_interval": 1790,
+      "dominant_position_share_unavailable_or_low": 1975,
+      "identity_not_in_registry": 0,
+      "goalkeeper": 131
+    },
+    "validation": {
+      "duplicate_keys": 0,
+      "missing_essential_identifiers": 0,
+      "invalid_output_minutes": 0,
+      "aggregation_and_rates_verified": true,
+      "unsupported_tiers_assigned": 0
+    },
+    "player_season_rows": 1284,
+    "players": 1284,
+    "eligible_position_model_matches": 1359,
+    "season_date_outlier_matches": 0,
+    "missing_competition_name_matches": 0,
+    "unresolved_competition_ids": [],
+    "player_seasons_with_name_variants": 1,
+    "player_seasons_with_multiple_teams": 0
+  },
+  "transfermarkt": {
+    "input_rows": 143562,
+    "exact_duplicate_rows_removed": 0,
+    "quarantined_rows": 0,
+    "clean_rows": 143562,
+    "invalid_cell_actions": 0,
+    "quarantine_reasons": {},
+    "model_exclusions_nonexclusive": {
+      "source_outside_primary_research": 143562,
+      "minutes_unavailable": 0,
+      "below_minimum_minutes": 32411,
+      "unknown_position": 799,
+      "position_not_observed_interval": 143562,
+      "dominant_position_share_unavailable_or_low": 143562,
+      "identity_not_in_registry": 0,
+      "goalkeeper": 9428
+    },
+    "validation": {
+      "duplicate_keys": 0,
+      "missing_essential_identifiers": 0,
+      "invalid_output_minutes": 0,
+      "aggregation_and_rates_verified": true,
+      "unsupported_tiers_assigned": 0
+    },
+    "player_season_rows": 13956,
+    "players": 7222,
+    "eligible_position_model_matches": 0,
+    "season_date_outlier_matches": 123,
+    "missing_competition_name_matches": 2101,
+    "unresolved_competition_ids": [
+      "CGB",
+      "KLUB",
+      "POCP"
+    ],
+    "player_seasons_with_name_variants": 0,
+    "player_seasons_with_multiple_teams": 288
+  },
+  "raw_files_sha256_verified": 170,
+  "identity_registry_rows": 54581,
+  "accepted_cross_source_links_used": 0,
+  "transfer_tiers": {
+    "status": "unavailable",
+    "reason": "No UEFA ranking snapshot, tier thresholds or dated transfer observations exist in this checkout."
+  },
+  "configuration": {
+    "version": "week06-v1",
+    "season_labels": {
+      "statsbomb": {
+        "43:106": "2022"
+      },
+      "wyscout": {
+        "28:10078": "2018"
+      }
+    },
+    "transfer_tiers": {
+      "status": "unavailable",
+      "reason": "No UEFA ranking snapshot, tier thresholds or dated transfer observations exist in this checkout."
+    }
+  },
+  "eligibility_thresholds": {
+    "minimum_minutes": 30,
+    "minimum_dominant_position_share": 0.8,
+    "exclude_goalkeepers_from_model": true
+  },
+  "output_datasets": {
+    "events_player_match_clean": {
+      "rows": 3785,
+      "columns": 117
+    },
+    "events_player_season": {
+      "rows": 1284,
+      "columns": 127
+    },
+    "transfermarkt_player_match_clean": {
+      "rows": 143562,
+      "columns": 122
+    },
+    "transfermarkt_player_season": {
+      "rows": 13956,
+      "columns": 127
+    }
+  }
+}

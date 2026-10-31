@@ -1,0 +1,53 @@
+{
+  "python": "3.13.2",
+  "input_sha256": {
+    "data/processed/research/events_player_match_clean.parquet": "d2d23c703e130b3ac61f35acf5a3385d8166912df65f8fc47a95d74e8a6bd210",
+    "data/processed/research/events_player_season.parquet": "c7c8869bb316689c3955347606079f39e0ea2b49176a2fed5a8063b5e2153175",
+    "data/processed/research/transfermarkt_player_match_clean.parquet": "4379566b7a8f9fc90c1416a39ac6d552685c2b386cace4c17c5265b9bf5da614",
+    "data/processed/research/transfermarkt_player_season.parquet": "c252056b0ed12cc2e821fd29117b26e260b86f0cea67cde8dc3828828ced27ba",
+    "data/processed/research/player_match_positions.parquet": "5fe58c71e2b02ada4fafa8b4c66465c8343fbd42a8cada963944e4fa37f75a08",
+    "data/processed/statsbomb/events_normalized.parquet": "3ee0d647181efa16051ad694510ba6ed6ed1f4f03864d58a1097c791408d7450",
+    "data/processed/wyscout/events_normalized.parquet": "c3704a674fba218780a533dce62f1ff4e9dd92723acba870d88b1ee241b69188",
+    "config/pipeline.yaml": "5708f45740e1f66b7bba4d15798651a537e8d6094ffce4b7a07c888178af2de1",
+    "config/positions.yaml": "4ab45c1296a9cf12f1a40c8e5b7f2cf2db5a5ef89bf18e6763531e52c0fc6f4a"
+  },
+  "checks": {
+    "events": {
+      "duplicate_keys": 0,
+      "missing_essential_identifiers": 0,
+      "invalid_output_minutes": 0,
+      "aggregation_and_rates_verified": true,
+      "unsupported_tiers_assigned": 0
+    },
+    "transfermarkt": {
+      "duplicate_keys": 0,
+      "missing_essential_identifiers": 0,
+      "invalid_output_minutes": 0,
+      "aggregation_and_rates_verified": true,
+      "unsupported_tiers_assigned": 0
+    }
+  },
+  "player_position_alignment_verified": true,
+  "event_matches_by_source": {
+    "statsbomb": 64,
+    "wyscout": 64
+  },
+  "event_rows": 3785,
+  "transfermarkt_rows": 143562,
+  "eligible_player_matches": 1359,
+  "eligible_unique_players": 540,
+  "event_appearances_with_per90": 1993,
+  "transfermarkt_appearances_with_per90": 143562,
+  "no_attributable_event_rows": 6,
+  "exact_appearance_duplicates_removed": 0,
+  "minimum_minutes": 30,
+  "minimum_dominant_position_share": 0.8,
+  "flagged_metric_values": 247,
+  "figures": [
+    "week8_positional_distribution.png",
+    "week8_per90_medians.png",
+    "week8_per90_boxplots.png",
+    "week8_positional_heatmap.png"
+  ],
+  "inputs_unchanged": true
+}

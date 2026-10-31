@@ -24,6 +24,11 @@ data/external/**
 !**/.gitkeep
 outputs/figures/**
 !outputs/figures/.gitkeep
+!outputs/figures/week8/
+!outputs/figures/week8/week8_positional_distribution.png
+!outputs/figures/week8/week8_per90_medians.png
+!outputs/figures/week8/week8_per90_boxplots.png
+!outputs/figures/week8/week8_positional_heatmap.png
 outputs/logs/
 outputs/reports/unresolved_player_matches.csv
 *.part
