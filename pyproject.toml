@@ -7,7 +7,7 @@ name = "football-positional-adaptability"
 version = "0.1.0"
 description = "Reproducible, source-separated football research data workflow"
 requires-python = ">=3.11"
-dependencies = ["pandas>=2.2,<3", "numpy>=2,<3", "pyarrow>=18", "requests>=2.32", "PyYAML>=6", "duckdb>=1.2", "matplotlib>=3.9", "ijson>=3.3", "scikit-learn>=1.6,<2"]
+dependencies = ["pandas>=2.2,<3", "numpy>=2,<3", "pyarrow>=18", "requests>=2.32", "PyYAML>=6", "duckdb>=1.2", "matplotlib>=3.9", "ijson>=3.3", "scikit-learn>=1.6,<2", "streamlit>=1.67,<2", "plotly>=6,<7"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.11"]

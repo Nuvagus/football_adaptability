@@ -31,6 +31,8 @@ outputs/figures/**
 !outputs/figures/week8/week8_positional_heatmap.png
 !outputs/figures/week9/
 !outputs/figures/week9/*.png
+!outputs/figures/week10/
+!outputs/figures/week10/*.png
 # Fitted trees can contain training measurements; keep model binaries local.
 outputs/models/
 outputs/logs/

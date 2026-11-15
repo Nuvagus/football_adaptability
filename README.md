@@ -143,6 +143,73 @@ provider-data publication policy. The command regenerates them from the verified
 Settings are in [modeling.yaml](config/modeling.yaml); [pipeline documentation](docs/PIPELINE.md)
 describes artifacts, model loading and reproduction.
 
+## Week 10 interactive application and model tuning
+
+The **Football Positional Adaptability Analyzer** is a local Streamlit/Plotly
+dashboard with searchable real players, match-specific predictions, two model
+choices, numerical position comparisons, Logistic Regression contributions,
+optional two-player comparison, and a model performance page.
+
+From the repository directory, on Windows PowerShell:
+
+```powershell
+# Create the environment only if it does not already exist.
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+.venv\Scripts\python.exe -m pip install -e . --no-deps
+
+# Offline training: requires the real Week 6 cleaned data described above.
+.venv\Scripts\python.exe scripts/tune_models.py
+.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Open **http://localhost:8501**. With the environment activated, the equivalent
+launch command is `streamlit run app.py`. The current checkout already contains
+the local data and generated models. A fresh clone does not: first follow the
+data acquisition/preprocessing steps above (`python scripts/run_pipeline.py
+--offline` only works when the raw downloads are already cached; omit `--offline`
+to acquire the configured real sources). No sample football results are substituted.
+
+Training typically takes roughly one to two minutes on the verified machine;
+hardware affects runtime. Run it once, then launch the app as often as needed.
+Selecting players never retrains models. Configuration is in `config/tuning.yaml`.
+Use the reload button after deliberately rebuilding artifacts.
+
+The models consume **one eligible player-match**, not a season aggregate. The
+same fitted imputation/scaling pipelines are used during training and inference.
+Seven observed outfield categories are ranked by `predict_proba`. These scores
+describe association with observed positions, **not a validated chance of
+successful positional adaptation**. Alternative rankings can contain low scores.
+
+On the retained 272-appearance player holdout, raw tuned Logistic Regression
+achieved accuracy **0.7610**, macro F1 **0.6562**; raw tuned Random Forest achieved
+**0.8015 / 0.6869**. Training-only probability selection retains raw Logistic
+Regression and sigmoid-calibrated Random Forest (**0.7941 / 0.6551** on that same
+holdout). The dashboard shows both tuned variants and Week 9 baselines. Calibration
+is a tradeoff, not a claim that every metric improves.
+
+```powershell
+.venv\Scripts\python.exe scripts/verify_week10.py --reproduce
+.venv\Scripts\python.exe scripts/plot_week10.py
+```
+
+The verification command runs the fixture tests, lint/format checks, actual model
+reload/inference checks, Streamlit interaction tests and local HTTP startup. The
+optional `--reproduce` repeats tuning in an isolated output folder and compares
+saved models, observations, predictions and evaluation results. Timing columns
+are excluded from equality checks. It writes `outputs/reports/week10/execution_checks.json`.
+
+Artifacts are in `outputs/models/week10/` (local-only models, observations,
+references and row-level predictions) and `outputs/reports/week10/` (versioned
+aggregate evaluations and provenance). Only trusted locally generated joblib
+artifacts may be loaded; dependency and checksum checks detect mismatches.
+Do not upload model binaries or provider observations to GitHub. The app does not
+require a database, API key, remote service or frontend build.
+
+See the [technical report](docs/WEEK_10_REPORT.md), [five-minute demo guide](docs/DEMO_GUIDE.md),
+[university progress summary](docs/WEEK_10_PROGRESS_REPORT.md), and
+[repository review](docs/week_10_repository_review.md).
+
 ## Output datasets
 
 | Research output | Unit and meaning |

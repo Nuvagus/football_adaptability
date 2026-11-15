@@ -1,0 +1,31 @@
+{
+  "models": {
+    "logistic_regression": {
+      "parameters": {
+        "classifier__C": 0.3,
+        "classifier__class_weight": "balanced",
+        "classifier__solver": "lbfgs"
+      },
+      "cv_macro_f1": 0.6685876360120637,
+      "probability_method": "raw",
+      "cv_log_loss": 0.7118299381799
+    },
+    "random_forest": {
+      "parameters": {
+        "classifier__n_estimators": 150,
+        "classifier__min_samples_split": 2,
+        "classifier__min_samples_leaf": 1,
+        "classifier__max_features": 0.5,
+        "classifier__max_depth": null,
+        "classifier__class_weight": "balanced"
+      },
+      "cv_macro_f1": 0.694279369050433,
+      "probability_method": "sigmoid",
+      "cv_log_loss": 0.6467745132203134
+    }
+  },
+  "default_model": "random_forest",
+  "algorithm_selection": "highest grouped training CV macro F1 of tuned raw pipelines",
+  "probability_selection": "lowest pooled training OOF log loss, raw vs nested-group sigmoid; ties prefer raw",
+  "diagnostic_limit": "Hyperparameter selection reused training folds; selection scores are not independent performance estimates."
+}

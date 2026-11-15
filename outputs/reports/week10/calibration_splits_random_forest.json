@@ -1,0 +1,37 @@
+[
+  {
+    "outer_fold": 0,
+    "inner_folds": 3,
+    "player_overlap": 0,
+    "fit_rows": 870,
+    "validation_rows": 217
+  },
+  {
+    "outer_fold": 1,
+    "inner_folds": 3,
+    "player_overlap": 0,
+    "fit_rows": 869,
+    "validation_rows": 218
+  },
+  {
+    "outer_fold": 2,
+    "inner_folds": 3,
+    "player_overlap": 0,
+    "fit_rows": 869,
+    "validation_rows": 218
+  },
+  {
+    "outer_fold": 3,
+    "inner_folds": 3,
+    "player_overlap": 0,
+    "fit_rows": 870,
+    "validation_rows": 217
+  },
+  {
+    "outer_fold": 4,
+    "inner_folds": 3,
+    "player_overlap": 0,
+    "fit_rows": 870,
+    "validation_rows": 217
+  }
+]
