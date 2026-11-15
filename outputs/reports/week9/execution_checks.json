@@ -1,0 +1,101 @@
+{
+  "lint": {
+    "command": [
+      "<repository>\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "returncode": 0,
+    "output": "All checks passed!"
+  },
+  "format": {
+    "command": [
+      "<repository>\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "returncode": 0,
+    "output": "79 files already formatted"
+  },
+  "tests": {
+    "command": [
+      "<repository>\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--basetemp",
+      "<repository>\\outputs\\logs\\week9\\verification-cdrkc3c0\\pytest"
+    ],
+    "returncode": 0,
+    "output": "........................................................................ [ 72%]\n...........................                                              [100%]\n99 passed in 9.51s"
+  },
+  "inputs_match_recorded_hashes": true,
+  "code_matches_recorded_hashes": true,
+  "player_overlap": 0,
+  "saved_models": {
+    "dummy": {
+      "predictions_match": true,
+      "metrics_match": true,
+      "probabilities_match": true
+    },
+    "logistic_regression": {
+      "predictions_match": true,
+      "metrics_match": true,
+      "probabilities_match": true
+    },
+    "random_forest": {
+      "predictions_match": true,
+      "metrics_match": true,
+      "probabilities_match": true
+    }
+  },
+  "reproduction_command": {
+    "command": [
+      "<repository>\\.venv\\Scripts\\python.exe",
+      "scripts/train_models.py",
+      "--output-root",
+      "<repository>\\outputs\\logs\\week9\\verification-cdrkc3c0\\reproduction"
+    ],
+    "returncode": 0,
+    "output": "Reusing Week 8 event coverage/rate validation for statsbomb...\nReusing Week 8 event coverage/rate validation for wyscout...\nTraining dummy: 5 grouped validation folds and training partition...\nTraining logistic_regression: 5 grouped validation folds and training partition...\nTraining random_forest: 5 grouped validation folds and training partition...\n              model partition  support  accuracy  balanced_accuracy  macro_precision  macro_recall  macro_f1\n              dummy      test      272  0.220588           0.142857         0.031513      0.142857  0.051635\nlogistic_regression      test      272  0.750000           0.670682         0.669558      0.670682  0.651249\n      random_forest      test      272  0.790441           0.639291         0.652085      0.639291  0.622707\n{\"reports\": \"C:\\\\Users\\\\iigre\\\\Desktop\\\\BME\\\\1.f\\\\ProLab1\\\\dev\\\\football-positional-adaptability\\\\outputs\\\\logs\\\\week9\\\\verification-cdrkc3c0\\\\reproduction\\\\reports\\\\week9\", \"models\": \"C:\\\\Users\\\\iigre\\\\Desktop\\\\BME\\\\1.f\\\\ProLab1\\\\dev\\\\football-positional-adaptability\\\\outputs\\\\logs\\\\week9\\\\verification-cdrkc3c0\\\\reproduction\\\\models\\\\week9\", \"local_data\": \"C:\\\\Users\\\\iigre\\\\Desktop\\\\BME\\\\1.f\\\\ProLab1\\\\dev\\\\football-positional-adaptability\\\\outputs\\\\logs\\\\week9\\\\verification-cdrkc3c0\\\\reproduction\\\\local\\\\week9\"}"
+  },
+  "reproduction_byte_comparisons": {
+    "reports/week9/class_distribution.csv": true,
+    "reports/week9/configuration.json": true,
+    "reports/week9/confusion_dummy.csv": true,
+    "reports/week9/confusion_logistic_regression.csv": true,
+    "reports/week9/confusion_random_forest.csv": true,
+    "reports/week9/cv_class_support.csv": true,
+    "reports/week9/cv_metrics.csv": true,
+    "reports/week9/data_quality.json": true,
+    "reports/week9/dataset_inventory.csv": true,
+    "reports/week9/feature_effects.csv": true,
+    "reports/week9/feature_inventory.csv": true,
+    "reports/week9/model_artifacts.json": true,
+    "reports/week9/per_class_metrics.csv": true,
+    "reports/week9/split_integrity.json": true,
+    "reports/week9/technical_report.md": true,
+    "reports/week9/test_metrics.csv": true,
+    "figures/week9/class_distribution.png": true,
+    "figures/week9/confusion_matrices.png": true,
+    "figures/week9/feature_analysis.png": true,
+    "figures/week9/model_comparison.png": true,
+    "models/week9/dummy.joblib": true,
+    "models/week9/logistic_regression.joblib": true,
+    "models/week9/random_forest.joblib": true,
+    "local/eligibility_audit.csv": true,
+    "local/split_manifest.csv": true,
+    "local/test_predictions_dummy.csv": true,
+    "local/test_predictions_logistic_regression.csv": true,
+    "local/test_predictions_random_forest.csv": true,
+    "local/training_dataset.parquet": true
+  },
+  "all_checks_passed": true
+}

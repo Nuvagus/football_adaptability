@@ -2,7 +2,7 @@
 
 Can observed player performance help estimate suitability for alternative playing positions?
 
-This university research repository acquires real football data, normalizes provider schemas and prepares exploratory features. **It does not train or claim to validate an adaptability model.** It never generates football observations or fills missing measurements with invented values.
+This university research repository acquires real football data, normalizes provider schemas and trains initial classifiers of **observed match positions**. It does not claim to validate positional adaptability. Source measurements remain unchanged; missing model inputs are imputed using training data only.
 
 ## Project status
 
@@ -100,7 +100,48 @@ See the [repository review](docs/week_08_repository_review.md) and
 [generated findings](outputs/reports/week8_analysis.md) for actual counts,
 metric definitions, missingness and limits. CSV/Parquet derivatives are local
 under `data/processed/research/*per90_features.*`; the report and aggregate
-figures are versioned. No additional dependencies or ML models are introduced.
+figures are versioned. This Week 8 stage itself introduces no ML models.
+
+## Week 9 initial position classifiers
+
+With the local Week 6 cleaned data available, install the updated dependencies and run:
+
+```powershell
+python -m pip install -r requirements-lock.txt
+python -m pip install -e . --no-deps
+python scripts/train_models.py
+python scripts/verify_week9.py --reproduce
+```
+
+The offline workflow reuses Week 8 coverage/per-90 functions and trains a majority
+DummyClassifier, scaled logistic regression and random forest. It uses 1,359
+StatsBomb player-match observations from 540 players, seven outfield classes and
+30 reviewed predictors. The 1,087 training and 272 test observations have no shared
+players; five-fold grouped validation uses only the training partition. Imputation,
+scaling and class weighting are fitted within each training fold.
+
+| Model | Test accuracy | Balanced accuracy | Macro F1 |
+| --- | --- | --- | --- |
+| Dummy | 0.2206 | 0.1429 | 0.0516 |
+| Logistic regression | 0.7500 | 0.6707 | 0.6512 |
+| Random forest | 0.7904 | 0.6393 | 0.6227 |
+
+Logistic regression leads on macro F1; the forest has zero CM test recall despite
+higher overall accuracy. These are same-tournament, unseen-player results. Matches
+are shared across partitions. Uncalibrated class probabilities are not evidence
+that a player would succeed in an alternative position.
+
+See the [technical report and Week 10 priorities](outputs/reports/week9/technical_report.md),
+[university progress report](docs/week_09_progress_report.md),
+[repository review](docs/week_09_repository_review.md) and
+[actual execution checks](outputs/reports/week9/execution_checks.json).
+Aggregate metrics, feature inventory, data quality, split audit and configuration
+are in `outputs/reports/week9/`; four figures are in `outputs/figures/week9/`.
+Three fitted Pipelines are available locally in `outputs/models/week9/`.
+Model binaries and row-level data remain outside Git, consistent with the repository's
+provider-data publication policy. The command regenerates them from the verified snapshot.
+Settings are in [modeling.yaml](config/modeling.yaml); [pipeline documentation](docs/PIPELINE.md)
+describes artifacts, model loading and reproduction.
 
 ## Output datasets
 

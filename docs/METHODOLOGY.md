@@ -1,6 +1,6 @@
 # Methodology
 
-The research asks whether observed technical, spatial and tactical performance can inform estimates of suitability for positions other than those a player usually occupies. The present stage constructs reproducible evidence for later modelling. It neither estimates suitability nor equates positional experience with adaptability.
+The research asks whether observed technical, spatial and tactical performance can inform estimates of suitability for positions other than those a player usually occupies. Week 9 adds supervised classification of the observed dominant match position using player-separated evaluation. This is a proxy research task; it does not validate positional suitability or equate positional experience with adaptability. See the [Week 9 methodology and results](../outputs/reports/week9/technical_report.md).
 
 ## Unit of observation and labels
 

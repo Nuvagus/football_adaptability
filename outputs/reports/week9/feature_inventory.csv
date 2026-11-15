@@ -1,0 +1,126 @@
+feature,selected,reason,unit,cohort_rows,cohort_missing,train_rows,train_missing,test_rows,test_missing,train_unique_observed_values,train_all_missing_dropped
+source,False,Identity/split audit only,not a predictor,1359,0,1087,0,272,0,,
+match_id,False,Identity/split audit only,not a predictor,1359,0,1087,0,272,0,,
+player_id,False,Identity/split audit only,not a predictor,1359,0,1087,0,272,0,,
+competition_id,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+competition,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+season_id,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+season,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+match_date,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+team_id,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+team,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+opponent,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+player_name,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+position_basis,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+minutes_basis,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+match_duration_minutes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+source_file,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+source_record_id,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+ingestion_timestamp,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+transformation_version,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+normalized_position,False,Target only: observed dominant match position,not a predictor,1359,0,1087,0,272,0,,
+position_group,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+source_position,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+minutes_played,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+started,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+dominant_position_share,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+positions_observed,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+observed_match_positions,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+is_generated,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+completed_passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+forward_passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+backward_passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+lateral_passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+long_passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+crosses,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+key_passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+passes_into_final_third,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+passes_into_penalty_area,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+carries,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+dribbles,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+successful_dribbles,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+shots,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+shots_on_target,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+goals,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+events_in_final_third,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+events_in_penalty_area,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+tackles,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+interceptions,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+pressures,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+blocks,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+clearances,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+defensive_duels,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+aerial_duels,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+ball_recoveries,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+carry_distance,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+xg,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+average_pass_length,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1,1087,0,272,1,,
+average_x,True,Recorded-event location mean/spread; no off-ball or position-label data,normalized 0-100 pitch-coordinate units,1359,0,1087,0,272,0,1087.0,False
+average_y,True,Recorded-event location mean/spread; no off-ball or position-label data,normalized 0-100 pitch-coordinate units,1359,0,1087,0,272,0,1087.0,False
+median_x,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+median_y,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+x_std,True,Recorded-event location mean/spread; no off-ball or position-label data,normalized 0-100 pitch-coordinate units,1359,0,1087,0,272,0,1087.0,False
+y_std,True,Recorded-event location mean/spread; no off-ball or position-label data,normalized 0-100 pitch-coordinate units,1359,0,1087,0,272,0,1087.0,False
+average_pass_origin_x,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1,1087,0,272,1,,
+average_pass_origin_y,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1,1087,0,272,1,,
+average_pass_destination_x,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1,1087,0,272,1,,
+average_pass_destination_y,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1,1087,0,272,1,,
+pass_completion_pct,True,Reviewed Week 8 rate; same-match observed performance,percent completed/attempted passes,1359,1,1087,0,272,1,425.0,False
+located_events,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+coordinate_complete_passes,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+eligible_for_model,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+passes_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,1067.0,False
+completed_passes_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,1056.0,False
+forward_passes_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,1058.0,False
+backward_passes_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,1031.0,False
+lateral_passes_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,794.0,False
+long_passes_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,974.0,False
+crosses_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,422.0,False
+key_passes_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,353.0,False
+passes_into_final_third_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,847.0,False
+passes_into_penalty_area_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,688.0,False
+carries_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,1060.0,False
+dribbles_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,474.0,False
+successful_dribbles_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,309.0,False
+shots_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,434.0,False
+shots_on_target_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,215.0,False
+goals_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,91.0,False
+events_in_final_third_per90,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+events_in_penalty_area_per90,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+tackles_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,566.0,False
+interceptions_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,430.0,False
+pressures_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,1010.0,False
+blocks_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,642.0,False
+clearances_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,547.0,False
+defensive_duels_per90,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+aerial_duels_per90,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+ball_recoveries_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,866.0,False
+carry_distance_per90,True,Reviewed Week 8 rate; same-match observed performance,normalized-coordinate distance per 90 minutes; not metres,1359,0,1087,0,272,0,1086.0,False
+xg_per90,True,Reviewed Week 8 rate; same-match observed performance,provider expected goals per 90 minutes,1359,0,1087,0,272,0,524.0,False
+assists,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+competition_type,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+input_row,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+source_season,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+season_definition,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+competition_key,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+season_key,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+season_date_outlier,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+canonical_player_id,False,Identity/split audit only,not a predictor,1359,0,1087,0,272,0,,
+identity_in_registry,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+normalized_player_name,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+yellow_cards,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1359,1087,1087,272,272,,
+red_cards,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1359,1087,1087,272,272,,
+preprocessing_version,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+transfer_destination_tier,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,1359,1087,1087,272,272,,
+transfer_tier_status,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+position_model_exclusion_reasons,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+assists_per90,True,Reviewed Week 8 rate; same-match observed performance,events per observed 90 minutes,1359,0,1087,0,272,0,63.0,False
+recorded_player_events,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+event_match_audited,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+performance_coverage,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+position_category,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+per90_available,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+per90_status,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+short_appearance,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,
+eligible_for_positional_analysis,False,"Excluded: metadata, leakage risk, unsupported or redundant measurement",not a predictor,1359,0,1087,0,272,0,,

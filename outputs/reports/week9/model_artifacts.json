@@ -1,0 +1,26 @@
+[
+  {
+    "model": "dummy",
+    "file": "models/week9/dummy.joblib",
+    "sha256": "6b263542afb2d273232b76c25e52592a02ec18daabb9a8957a30b6a735fe831a",
+    "bytes": 1281,
+    "fit_partition": "train",
+    "fit_rows": 1087
+  },
+  {
+    "model": "logistic_regression",
+    "file": "models/week9/logistic_regression.joblib",
+    "sha256": "1e4f57957906f42401dc99aa683e01815d304745e6f619ffc403e734d731e1e2",
+    "bytes": 4019,
+    "fit_partition": "train",
+    "fit_rows": 1087
+  },
+  {
+    "model": "random_forest",
+    "file": "models/week9/random_forest.joblib",
+    "sha256": "83b8f511aab95feea59ce25b4141ef60479a9965b83cd46f1ba8ca00c433b1b3",
+    "bytes": 3676058,
+    "fit_partition": "train",
+    "fit_rows": 1087
+  }
+]

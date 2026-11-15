@@ -1,0 +1,51 @@
+{
+  "input_rows": 3785,
+  "deduplicated_rows": 3785,
+  "exact_duplicates_removed": 0,
+  "input_players_by_source": {
+    "statsbomb": 680,
+    "wyscout": 604
+  },
+  "input_rows_by_source": {
+    "statsbomb": 1995,
+    "wyscout": 1790
+  },
+  "eligible_rows": 1359,
+  "eligible_players": 540,
+  "excluded_rows": 2426,
+  "failed_rules_overlapping": {
+    "reviewed_source": 1790,
+    "observed_position": 1790,
+    "known_outfield_position": 1921,
+    "sufficient_minutes": 2138,
+    "reviewed_minutes": 1790,
+    "dominant_position": 1975,
+    "registered_identity": 0,
+    "upstream_eligible": 2426,
+    "week8_eligible": 2426,
+    "audited_event_sample": 6
+  },
+  "class_rows": {
+    "AM": 53,
+    "CB": 299,
+    "CM": 91,
+    "DM": 219,
+    "FB_WB": 280,
+    "FORWARD": 190,
+    "WINGER": 227
+  },
+  "class_players_nonadditive": {
+    "AM": 35,
+    "CB": 111,
+    "CM": 49,
+    "DM": 103,
+    "FB_WB": 112,
+    "FORWARD": 89,
+    "WINGER": 109
+  },
+  "majority_minority_row_ratio": 5.6415094339622645,
+  "selected_feature_count": 30,
+  "missing_cells": 1,
+  "rows_with_missing_features": 1,
+  "class_decision": "Retain all observed eligible outfield classes; no label merging or inferred alternatives."
+}

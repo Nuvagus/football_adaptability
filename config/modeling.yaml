@@ -1,0 +1,16 @@
+# Initial settings, chosen before examining held-out scores. No tuning in Week 9.
+random_state: 42
+holdout_folds: 5  # First StratifiedGroupKFold fold, approximately 20% of rows.
+cv_folds: 5
+minimum_class_players: 10
+logistic_regression:
+  C: 1.0
+  max_iter: 2000
+  solver: lbfgs
+  class_weight: balanced
+random_forest:
+  n_estimators: 300
+  min_samples_leaf: 2
+  max_features: sqrt
+  class_weight: balanced_subsample
+  n_jobs: 1
