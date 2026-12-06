@@ -14,3 +14,15 @@ jobs:
       - run: python -m ruff check .
       - run: python -m ruff format --check .
       - run: python -m pytest -q
+      - name: Verify the deployed dashboard snapshot
+        run: |
+          python - <<'PY'
+          from positional_adaptability.core import ROOT
+          from positional_adaptability.dashboard.data import load_artifacts
+          from scripts.verify_week10 import real_ui_smoke
+
+          data = load_artifacts(ROOT / "outputs")
+          checks = real_ui_smoke(data)
+          print(checks)
+          assert all(checks.values()), checks
+          PY

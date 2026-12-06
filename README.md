@@ -222,7 +222,8 @@ See the [technical report](docs/WEEK_10_REPORT.md), [five-minute demo guide](doc
 The repository root is the contents of `football-positional-adaptability`; the
 entrypoint is `app.py`, without an extra enclosing directory.
 
-1. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub.
+1. Open [Deploy this dashboard](https://share.streamlit.io/deploy?repository=Nuvagus%2Ffootball_adaptability&branch=main&mainModule=app.py)
+   and sign in with GitHub. The link pre-fills the repository, branch and entrypoint.
 2. Select **Create app**, then use repository **Nuvagus/football_adaptability**,
    branch **main**, and main file path **app.py**.
 3. In **Advanced settings**, choose **Python 3.13**, matching the saved models.
