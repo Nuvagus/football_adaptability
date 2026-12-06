@@ -34,18 +34,24 @@ This repository prepares observational evidence for later positional-compatibili
 | 12 | Deliberately outside primary table | Transfermarkt (validation), SkillCorner/PFF (tracking extension), Metrica (development sample), FIFA (ratings), market values (auxiliary), Last Row (educational accuracy limitations) |
 | 13 | Synthetic/fabricated research rows? | NO. Every normalized primary event ID verified against downloaded originals; raw hashes verified; fixtures isolated in tests. |
 | 14 | Reproducible? | YES for downloaded configuration with published endpoints/cached checksums; manual sources require lawful access; mutable Transfermarkt files require the same snapshot for byte-identical reproduction. |
-| 15 | Automated tests | YES. 28 passed in 0.47s |
+| 15 | Automated tests | YES. 53 passed in 2.38s |
 | 16 | Pushed to GitHub? | NO. GitHub CLI unavailable; authentication cannot be checked; local work complete |
 
 ## Datasets produced
 
 | Dataset | Rows |
 | --- | --- |
+| research/events_player_match_clean.parquet | 3785 |
+| research/events_player_season.parquet | 1284 |
+| research/events_quarantined_matches.parquet | 0 |
 | research/player_identity_map.parquet | 54581 |
 | research/player_match_features.parquet | 3785 |
 | research/player_match_positions.parquet | 4729 |
 | research/player_position_history.parquet | 1284 |
 | research/player_position_profiles.parquet | 1755 |
+| research/transfermarkt_player_match_clean.parquet | 143562 |
+| research/transfermarkt_player_season.parquet | 13956 |
+| research/transfermarkt_quarantined_matches.parquet | 0 |
 | statsbomb/events_normalized.parquet | 234637 |
 | statsbomb/lineup_intervals_audit.parquet | 2958 |
 | statsbomb/matches.parquet | 64 |

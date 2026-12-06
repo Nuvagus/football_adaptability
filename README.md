@@ -138,8 +138,9 @@ See the [technical report and Week 10 priorities](outputs/reports/week9/technica
 Aggregate metrics, feature inventory, data quality, split audit and configuration
 are in `outputs/reports/week9/`; four figures are in `outputs/figures/week9/`.
 Three fitted Pipelines are available locally in `outputs/models/week9/`.
-Model binaries and row-level data remain outside Git, consistent with the repository's
-provider-data publication policy. The command regenerates them from the verified snapshot.
+These Week 9 model binaries and row-level data remain outside Git.
+The command regenerates them from the verified snapshot. The Week 10 deployment
+snapshot described below is included separately for the Streamlit application.
 Settings are in [modeling.yaml](config/modeling.yaml); [pipeline documentation](docs/PIPELINE.md)
 describes artifacts, model loading and reproduction.
 
@@ -158,17 +159,17 @@ python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 .venv\Scripts\python.exe -m pip install -e . --no-deps
 
-# Offline training: requires the real Week 6 cleaned data described above.
-.venv\Scripts\python.exe scripts/tune_models.py
+# The committed Week 10 snapshot is ready to load; training is optional.
 .venv\Scripts\python.exe -m streamlit run app.py
 ```
 
 Open **http://localhost:8501**. With the environment activated, the equivalent
-launch command is `streamlit run app.py`. The current checkout already contains
-the local data and generated models. A fresh clone does not: first follow the
-data acquisition/preprocessing steps above (`python scripts/run_pipeline.py
---offline` only works when the raw downloads are already cached; omit `--offline`
-to acquire the configured real sources). No sample football results are substituted.
+launch command is `streamlit run app.py`. A fresh clone contains the verified
+Week 10 models, observations and reports needed by the dashboard.
+To rebuild the models, first follow the data acquisition/preprocessing steps above
+and then run `python scripts/tune_models.py`. `python scripts/run_pipeline.py --offline`
+only works when the raw downloads are already cached; omit `--offline` to acquire
+the configured real sources. No sample football results are substituted.
 
 Training typically takes roughly one to two minutes on the verified machine;
 hardware affects runtime. Run it once, then launch the app as often as needed.
@@ -199,16 +200,57 @@ optional `--reproduce` repeats tuning in an isolated output folder and compares
 saved models, observations, predictions and evaluation results. Timing columns
 are excluded from equality checks. It writes `outputs/reports/week10/execution_checks.json`.
 
-Artifacts are in `outputs/models/week10/` (local-only models, observations,
+Artifacts are in `outputs/models/week10/` (versioned deployment models, observations,
 references and row-level predictions) and `outputs/reports/week10/` (versioned
 aggregate evaluations and provenance). Only trusted locally generated joblib
 artifacts may be loaded; dependency and checksum checks detect mismatches.
-Do not upload model binaries or provider observations to GitHub. The app does not
-require a database, API key, remote service or frontend build.
+The deployment includes only the 12 model-directory files listed in
+`outputs/reports/week10/artifact_manifest.json` (about 9.55 MiB). Fitted models
+can retain training measurements, and the snapshot includes individual player-match
+observations; these artifacts retain the source data terms and are not MIT-licensed
+project code. Raw downloads and the full processed research datasets remain local.
+`.gitattributes` preserves the snapshot's exact bytes across operating systems so
+the manifest checksums remain valid on Streamlit's Linux servers.
+The app does not require a database, API key, remote service or frontend build.
 
 See the [technical report](docs/WEEK_10_REPORT.md), [five-minute demo guide](docs/DEMO_GUIDE.md),
 [university progress summary](docs/WEEK_10_PROGRESS_REPORT.md), and
 [repository review](docs/week_10_repository_review.md).
+
+## Deploy to Streamlit Community Cloud
+
+The repository root is the contents of `football-positional-adaptability`; the
+entrypoint is `app.py`, without an extra enclosing directory.
+
+1. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub.
+2. Select **Create app**, then use repository **Nuvagus/football_adaptability**,
+   branch **main**, and main file path **app.py**.
+3. In **Advanced settings**, choose **Python 3.13**, matching the saved models.
+   This application needs no secrets.
+4. Deploy. The root `requirements.txt` installs the locked dependency versions
+   and the local package. The app loads the included snapshot without training
+   or downloading the original tournaments.
+
+See the [official deployment instructions](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
+If the artifact or dependency checks fail, restore a matching model/report snapshot
+and `requirements-lock.txt`; do not bypass the checks. Regenerating models can change
+the versioned snapshot, so review those files before publishing an update.
+
+## Final report figures
+
+Generate the seven report panels, numerical evidence, interpretations and delivery
+ZIP from the existing real data and fitted models:
+
+```powershell
+.venv\Scripts\python.exe scripts/generate_report_figures.py
+```
+
+Outputs are in `outputs/report_figures/` and `outputs/report_figures.zip`.
+The workflow checks the original cohort/split/predictions, uses 30 holdout
+permutations per input and model, exports publication-sized 300 DPI PNG/vector
+PDF figures, and captures the actual local application with Chrome or Edge.
+It distinguishes the historical raw model scores from the app's calibrated RF.
+See [report figure methods, validation and exact reproduction commands](docs/REPORT_FIGURES.md).
 
 ## Output datasets
 
@@ -226,7 +268,7 @@ Use [feature_groups.json](config/feature_groups.json) as an explicit predictor a
 
 ## Data licences / attribution
 
-Project code is MIT licensed. Third-party data retains its own terms; the project licence does not relicense it. StatsBomb requires attribution and its logo with published analysis; its custom agreement also restricts redistribution and commercial exploitation and requests registration of interest. Read the linked source agreement before reuse. This repository publishes code and aggregate research summaries, not raw or processed third-party datasets.
+Project code is MIT licensed. Third-party data retains its own terms; the project licence does not relicense it. StatsBomb requires attribution and its logo with published analysis; its custom agreement also restricts redistribution and commercial exploitation and requests registration of interest. Read the linked source agreement before reuse. This repository includes code, aggregate research summaries and the limited Week 10 deployment snapshot described above. Raw provider downloads and the full processed research datasets are excluded.
 
 Data source: **StatsBomb**.
 
@@ -248,12 +290,15 @@ These are selected men's tournaments and a small tracking sample, with substanti
 
 ## GitHub publication
 
-If GitHub CLI is missing on Windows, install it with `winget install --id GitHub.cli --exact`, then open a fresh terminal. From this repository:
+The project is hosted at [Nuvagus/football_adaptability](https://github.com/Nuvagus/football_adaptability).
+From this repository, publish reviewed updates with:
 
 ```powershell
-gh auth login
-gh auth status
-gh repo create football-positional-adaptability --public --source=. --remote=origin --push
+git add .
+git diff --cached --stat
+git commit -m "Update football dashboard"
+git push origin main
 ```
 
-If you already created the repository, add its actual URL as `origin` and run `git push -u origin main`. Never place tokens in repository files or command arguments.
+The `origin` URL is `https://github.com/Nuvagus/football_adaptability.git`.
+Never place tokens in repository files or command arguments.

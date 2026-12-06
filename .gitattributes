@@ -1,0 +1,4 @@
+# The artifact manifest hashes exact bytes. Preserve the generated snapshot on
+# Windows and Linux instead of converting CSV/JSON line endings during checkout.
+outputs/models/week10/** -text
+outputs/reports/week10/** -text

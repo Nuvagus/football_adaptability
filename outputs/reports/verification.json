@@ -6,16 +6,16 @@
   },
   "format": {
     "returncode": 0,
-    "output": "51 files already formatted"
+    "output": "58 files already formatted"
   },
   "tests": {
     "returncode": 0,
-    "output": "............................                                             [100%]\n28 passed in 0.47s"
+    "output": ".......................................................                  [100%]\n55 passed in 2.74s"
   },
   "git_file_checks": {
     "forbidden_paths": [],
     "possible_credentials": [],
-    "checked_tracked_and_unignored_files": 90
+    "checked_tracked_and_unignored_files": 106
   },
   "github": {
     "cli_available": false,

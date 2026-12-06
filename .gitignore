@@ -1,6 +1,7 @@
 .env
 .env.*
 !.env.example
+.streamlit/secrets.toml
 **/kaggle.json
 **/access_token
 *.pem
@@ -33,8 +34,26 @@ outputs/figures/**
 !outputs/figures/week9/*.png
 !outputs/figures/week10/
 !outputs/figures/week10/*.png
-# Fitted trees can contain training measurements; keep model binaries local.
-outputs/models/
+# Only the verified Week 10 deployment snapshot is published.
+# Other fitted models and newly generated artifacts remain local by default.
+outputs/models/*
+!outputs/models/week10/
+outputs/models/week10/*
+!outputs/models/week10/eligibility_audit.csv
+!outputs/models/week10/logistic_regression.joblib
+!outputs/models/week10/observations.parquet
+!outputs/models/week10/random_forest.joblib
+!outputs/models/week10/references.parquet
+!outputs/models/week10/split_manifest.csv
+!outputs/models/week10/test_predictions_logistic_regression_baseline.csv
+!outputs/models/week10/test_predictions_logistic_regression_tuned_raw.csv
+!outputs/models/week10/test_predictions_logistic_regression_tuned_sigmoid.csv
+!outputs/models/week10/test_predictions_random_forest_baseline.csv
+!outputs/models/week10/test_predictions_random_forest_tuned_raw.csv
+!outputs/models/week10/test_predictions_random_forest_tuned_sigmoid.csv
+# Final report tables include individual held-out observations; keep delivery local.
+outputs/report_figures/
+outputs/report_figures.zip
 outputs/logs/
 outputs/reports/unresolved_player_matches.csv
 *.part

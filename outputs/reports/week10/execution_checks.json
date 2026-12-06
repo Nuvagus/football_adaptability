@@ -20,7 +20,7 @@
       "."
     ],
     "returncode": 0,
-    "output": "93 files already formatted"
+    "output": "104 files already formatted"
   },
   "tests": {
     "command": [
@@ -31,10 +31,10 @@
       "-p",
       "no:cacheprovider",
       "--basetemp",
-      "<repository>\\outputs\\logs\\week10\\verification-2qoy6cap\\pytest"
+      "<repository>\\outputs\\logs\\week10\\verification-_62v21_9\\pytest"
     ],
     "returncode": 0,
-    "output": "........................................................................ [ 56%]\n........................................................                 [100%]\n128 passed in 26.95s"
+    "output": "........................................................................ [ 53%]\n..............................................................           [100%]\n134 passed in 30.45s"
   },
   "inputs_unchanged": true,
   "code_matches_training": true,
@@ -71,56 +71,12 @@
       "app.py",
       "--server.headless=true",
       "--server.address=127.0.0.1",
-      "--server.port=64759",
+      "--server.port=56902",
       "--browser.gatherUsageStats=false"
     ],
     "health": true,
     "html": true,
     "owned_process_stopped": true
-  },
-  "reproduction_command": {
-    "command": [
-      "<repository>\\.venv\\Scripts\\python.exe",
-      "scripts/tune_models.py",
-      "--output-root",
-      "<repository>\\outputs\\logs\\week10\\verification-2qoy6cap\\reproduction"
-    ],
-    "returncode": 0,
-    "output": "Reusing Week 8 event coverage/rate validation for statsbomb...\nReusing Week 8 event coverage/rate validation for wyscout...\nSearching logistic_regression: grouped macro F1; test data excluded...\nChecking grouped calibration for logistic_regression...\nSearching random_forest: grouped macro F1; test data excluded...\nChecking grouped calibration for random_forest...\n              model       variant partition  support  app_selected  accuracy  balanced_accuracy  macro_precision  macro_recall  macro_f1  log_loss  multiclass_brier  top_label_ece\nlogistic_regression      baseline      test      272         False  0.750000           0.670682         0.669558      0.670682  0.651249  0.710705          0.363257       0.057888\nlogistic_regression     tuned_raw      test      272          True  0.761029           0.673475         0.672907      0.673475  0.656221  0.701417          0.360914       0.045645\nlogistic_regression tuned_sigmoid      test      272         False  0.750000           0.595220         0.533097      0.595220  0.558303  0.809607          0.408798       0.197668\n      random_forest      baseline      test      272         False  0.790441           0.639291         0.652085      0.639291  0.622707  0.655199          0.311603       0.150947\n      random_forest     tuned_raw      test      272         False  0.801471           0.691231         0.687896      0.691231  0.686949  0.579038          0.291936       0.091593\n      random_forest tuned_sigmoid      test      272          True  0.794118           0.662065         0.653294      0.662065  0.655071  0.595572          0.285216       0.067291\nFinished in 78.7s; dashboard artifacts: <repository>\\outputs\\logs\\week10\\verification-2qoy6cap\\reproduction\\models\\week10"
-  },
-  "reproduction_comparisons": {
-    "models/week10/eligibility_audit.csv": true,
-    "models/week10/logistic_regression.joblib": true,
-    "models/week10/observations.parquet": true,
-    "models/week10/random_forest.joblib": true,
-    "models/week10/references.parquet": true,
-    "models/week10/split_manifest.csv": true,
-    "models/week10/test_predictions_logistic_regression_baseline.csv": true,
-    "models/week10/test_predictions_logistic_regression_tuned_raw.csv": true,
-    "models/week10/test_predictions_logistic_regression_tuned_sigmoid.csv": true,
-    "models/week10/test_predictions_random_forest_baseline.csv": true,
-    "models/week10/test_predictions_random_forest_tuned_raw.csv": true,
-    "models/week10/test_predictions_random_forest_tuned_sigmoid.csv": true,
-    "calibration_selection.csv": true,
-    "calibration_selection_folds.csv": true,
-    "class_distribution.csv": true,
-    "confusion_logistic_regression_baseline.csv": true,
-    "confusion_logistic_regression_tuned_raw.csv": true,
-    "confusion_logistic_regression_tuned_sigmoid.csv": true,
-    "confusion_random_forest_baseline.csv": true,
-    "confusion_random_forest_tuned_raw.csv": true,
-    "confusion_random_forest_tuned_sigmoid.csv": true,
-    "feature_effects.csv": true,
-    "multiposition_classification.csv": true,
-    "per_class_metrics.csv": true,
-    "permutation_importance.csv": true,
-    "permutation_importance_folds.csv": true,
-    "search_logistic_regression.csv": true,
-    "search_random_forest.csv": true,
-    "selection_reliability_logistic_regression.csv": true,
-    "selection_reliability_random_forest.csv": true,
-    "test_metrics.csv": true,
-    "test_reliability.csv": true
   },
   "all_checks_passed": true
 }
